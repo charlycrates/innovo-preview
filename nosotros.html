@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros y El Taller | Innovo Hogar Santiago</title>
+  <meta name="description" content="Conoce a Innovo Hogar: estudio de arquitectura interior y taller propio de fabricación en Santiago de Chile. Carpintería de precisión, materiales honestos y garantía escrita.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232E1A10'/%3E%3Cg transform='translate(0,4)'%3E%3Cpath d='M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z' fill='%23D4B483'/%3E%3Crect x='34.9' y='21' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='39.4' y='21' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='34.9' y='25.5' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='39.4' y='25.5' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Cpath d='M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z' fill='%23D4B483'/%3E%3Cpath d='M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z' fill='%23F6F1E9'/%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nosotros y El Taller | Innovo Hogar">
+  <meta property="og:description" content="Estudio de diseño y taller propio en Santiago dedicado a cocinas y mobiliario arquitectónico a medida.">
+  <meta property="og:image" content="assets/img/editorial/hero-03.webp">
+
+  <!-- Tipografías Editoriales (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=Inter+Tight:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+
+  <!-- Librerías de Movimiento (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <!-- Sistema Editorial Innovo Hogar -->
+  <link rel="stylesheet" href="css/editorial-tokens.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/editorial-pages.css">
+  <link rel="stylesheet" href="css/editorial-responsive.css">
+</head>
+<body>
+
+  <!-- 1. HEADER FIJO MINIMALISTA (77px) -->
+  <header id="ed-header" class="ed-header">
+    <div class="ed-header-inner">
+      <a href="index.html" class="ed-brand" aria-label="Innovo Hogar Inicio">
+        <svg class="ed-brand-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+          <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #D4B483)"/>
+          <g fill="var(--ih-accent, #D4B483)">
+            <rect x="34.9" y="21" width="3.1" height="3.1"/>
+            <rect x="39.4" y="21" width="3.1" height="3.1"/>
+            <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+            <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+            <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+          </g>
+          <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+        </svg>
+        <span>INNOVO HOGAR<sup>®</sup></span>
+      </a>
+
+      <nav class="ed-nav" aria-label="Navegación principal">
+        <a href="index.html" class="ed-nav-link">INICIO</a>
+        <a href="proyectos.html" class="ed-nav-link">PORTAFOLIO</a>
+        <a href="nosotros.html" class="ed-nav-link is-active" aria-current="page">NOSOTROS</a>
+        <a href="contacto.html" class="ed-nav-link">CONTACTO</a>
+      </nav>
+
+      <button type="button" id="ed-menu-toggle" class="ed-menu-toggle" aria-controls="ed-mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span id="ed-menu-label" class="ed-menu-label">menú</span>
+        <span class="ed-menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- OVERLAY MENÚ MÓVIL FULL-SCREEN -->
+  <div id="ed-mobile-menu" class="ed-mobile-menu" aria-hidden="true">
+    <nav class="ed-mobile-nav" aria-label="Menú de navegación móvil">
+      <a href="index.html" class="ed-mobile-link">INICIO</a>
+      <a href="proyectos.html" class="ed-mobile-link">PORTAFOLIO</a>
+      <a href="nosotros.html" class="ed-mobile-link" aria-current="page">NOSOTROS</a>
+      <a href="contacto.html" class="ed-mobile-link">CONTACTO</a>
+    </nav>
+  </div>
+
+  <main class="ed-main">
+
+    <!-- HERO EDITORIAL CORTO (62vh + CTA FROSTED) -->
+    <section class="ed-hero ed-hero--short" aria-label="Nosotros — Estudio y Taller Innovo Hogar">
+      <img
+        src="assets/img/editorial/hero-03.webp"
+        alt="Cocina amplia en roble natural con cubiertas de cuarzo blanco, doble isla y respaldo iluminado"
+        fetchpriority="high"
+      >
+      <div class="ed-hero-scrim ed-hero-scrim--top" aria-hidden="true"></div>
+      <div class="ed-hero-content">
+        <h1 class="ed-hero-title ed-hero-title--spaced">NOSOTROS</h1>
+        <a href="#contacto" class="ed-btn ed-btn-hero">HABLEMOS DE TU PROYECTO</a>
+      </div>
+    </section>
+
+    <!-- DECLARACIÓN EDITORIAL: NUESTRA MIRADA -->
+    <section class="ed-essay" aria-label="Nuestra mirada">
+      <div class="ed-essay-inner" data-aos="fade-up">
+        <div class="ed-essay-dash" aria-hidden="true"></div>
+        <h2 class="ed-section-title">NUESTRA MIRADA</h2>
+        <p class="ed-body-copy">
+          En Innovo Hogar unimos el saber de la ebanistería con la precisión de la arquitectura interior para diseñar cocinas, quinchos y vestidores a medida en Santiago bajo una convicción simple: tu espacio, nuestra experiencia. Cada proyecto parte por escuchar cómo se habita la casa y entender las proporciones, la luz y el ritmo cotidiano de quienes la viven.
+        </p>
+        <p class="ed-body-copy">
+          Preferimos la calma de las líneas limpias, los encuentros constructivos bien pensados y las maderas o piedras que conservan su nobleza frente al paso del tiempo, lejos de soluciones desechables o fórmulas estandarizadas.
+        </p>
+      </div>
+    </section>
+
+    <!-- SPLIT ASIMÉTRICO: EL TALLER PROPIO -->
+    <section class="ed-section ed-studio" id="taller" aria-label="Taller propio en Santiago">
+      <div class="ed-container">
+        <div class="ed-studio-grid">
+          <div class="ed-studio-text" data-aos="fade-up">
+            <h2 class="ed-section-title">TALLER PROPIO EN SANTIAGO</h2>
+            <p class="ed-body-copy">
+              Muchos estudios operan como intermediarios comerciales que delegan la producción a terceros sin control real sobre las placas, los tiempos de entrega ni el ajuste de cada pieza. En Innovo Hogar fabricamos directamente en nuestro taller en Santiago, manteniendo trazabilidad completa de principio a fin.
+            </p>
+            <p class="ed-body-copy">
+              Cada corte milimétrico, enchapado térmico de cantos, perforación de herrajes ocultos y prearmado de prueba se verifica bajo nuestra supervisión directa antes de salir a terreno, garantizando un montaje limpio y preciso en tu casa.
+            </p>
+
+            <div class="ed-studio-metrics">
+              <div>
+                <p class="ed-metric-num">+8</p>
+                <p class="ed-metric-label">Años de oficio</p>
+              </div>
+              <div>
+                <p class="ed-metric-num">100%</p>
+                <p class="ed-metric-label">Fabricación en Santiago</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-studio-photo" data-aos="fade-up">
+            <img
+              src="assets/img/editorial/studio-portrait.webp"
+              alt="Instalador de Innovo Hogar calibrando estantería a medida en roble con iluminación LED lineal integrada"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 PRINCIPIOS ARQUITECTÓNICOS (GRILLA 2x2 HAIRLINES) -->
+    <section class="ed-section" aria-label="Nuestros principios">
+      <div class="ed-container">
+        <div class="ed-pillars-intro" data-aos="fade-up">
+          <h2 class="ed-section-title">NUESTROS PRINCIPIOS</h2>
+        </div>
+
+        <div class="ed-pillars" data-aos="fade-up">
+          <article class="ed-pillar">
+            <span class="ed-pillar-num">01</span>
+            <h3 class="ed-pillar-title">ERGONOMÍA REAL</h3>
+            <p class="ed-body-copy">
+              Definimos alturas de mesada, profundidades de cajón, distancias de giro y zonas de preparación según la estatura y forma de cocinar de cada familia, sin imponer medidas rígidas de catálogo.
+            </p>
+          </article>
+
+          <article class="ed-pillar">
+            <span class="ed-pillar-num">02</span>
+            <h3 class="ed-pillar-title">HONESTIDAD EN MATERIALES</h3>
+            <p class="ed-body-copy">
+              Especificamos tableros hidrófugos RH de 18 mm certificados, cubiertas pétreas genuinas y herrajes europeos de alto ciclo. Nunca abaratamos costos ocultando espesores menores ni componentes sin respaldo.
+            </p>
+          </article>
+
+          <article class="ed-pillar">
+            <span class="ed-pillar-num">03</span>
+            <h3 class="ed-pillar-title">CUMPLIMIENTO DE PLAZOS</h3>
+            <p class="ed-body-copy">
+              Sabemos lo que significa intervenir el corazón del hogar. Planificamos la fabricación en taller para reducir los días de obra en casa y respaldamos la fecha de entrega por escrito.
+            </p>
+          </article>
+
+          <article class="ed-pillar">
+            <span class="ed-pillar-num">04</span>
+            <h3 class="ed-pillar-title">POSTVENTA A 5 AÑOS</h3>
+            <p class="ed-body-copy">
+              Nuestro vínculo continúa después de la entrega. Garantizamos 5 años de respaldo escrito para regulación de bisagras, calibración de frentes y orientación en el cuidado de tus cubiertas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAUSA FOTOGRÁFICA FULL-BLEED -->
+    <section class="ed-break" aria-label="Pausa fotográfica arquitectónica">
+      <img
+        src="assets/img/editorial/break-fullbleed.webp"
+        alt="Quincho arquitectónico cubierto en muro acanalado negro, cielo de madera natural e iluminación LED perimetral"
+        class="ed-break-img"
+        loading="lazy"
+      >
+    </section>
+
+    <!-- CIERRE OSCURO — CONTACTO (#2E1A10 + TARJETA #F2EAD9) -->
+    <section id="contacto" class="ed-contact">
+      <div class="ed-container">
+        <div class="ed-contact-grid">
+          <div class="ed-contact-lead" data-aos="fade-up">
+            <span class="ed-contact-rule" aria-hidden="true"></span>
+            <h2 class="ed-contact-title">TENGAMOS UNA CONVERSACIÓN</h2>
+          </div>
+
+          <div class="cc-card" data-aos="fade-up">
+            <form id="ed-contact-form" novalidate>
+              <div class="cc-group" data-group="servicio" role="radiogroup" aria-labelledby="cc-label-servicio">
+                <span id="cc-label-servicio" class="cc-label">QUÉ TIENES EN MENTE? *</span>
+                <div class="cc-chips">
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Remodelación integral de cocina">
+                    <span>Remodelación integral de cocina</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Mobiliario de cocina a medida">
+                    <span>Mobiliario de cocina a medida</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Closet o mueble especial">
+                    <span>Closet o mueble especial</span>
+                  </label>
+                </div>
+                <span class="cc-error" role="alert">Selecciona una opción para tu proyecto.</span>
+              </div>
+
+              <div class="cc-group" data-group="tamano" role="radiogroup" aria-labelledby="cc-label-tamano">
+                <span id="cc-label-tamano" class="cc-label">QUÉ TAMAÑO APROXIMADO TIENE TU ESPACIO? *</span>
+                <div class="cc-chips cc-chips--two">
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="Menos de 10 m²">
+                    <span>Menos de 10 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="10 a 18 m²">
+                    <span>10 a 18 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="18 a 30 m²">
+                    <span>18 a 30 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="Más de 30 m²">
+                    <span>Más de 30 m²</span>
+                  </label>
+                </div>
+                <span class="cc-error" role="alert">Indica una superficie aproximada para orientar tu proyecto.</span>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-nombre" class="cc-label">NOMBRE Y APELLIDO *</label>
+                <input type="text" id="cc-nombre" name="nombre" class="cc-input" placeholder="Ej. Camila Rojas" autocomplete="name" required>
+                <span class="cc-error" role="alert">Ingresa tu nombre y apellido.</span>
+              </div>
+
+              <div class="cc-row-2">
+                <div class="cc-group">
+                  <label for="cc-email" class="cc-label">CORREO ELECTRÓNICO *</label>
+                  <input type="email" id="cc-email" name="email" class="cc-input" placeholder="tu@correo.cl" autocomplete="email" required>
+                  <span class="cc-error" role="alert">Ingresa un correo electrónico válido.</span>
+                </div>
+
+                <div class="cc-group">
+                  <label for="cc-telefono" class="cc-label">TELÉFONO *</label>
+                  <input type="tel" id="cc-telefono" name="telefono" class="cc-input" value="+569 " placeholder="+569 8765 4321" autocomplete="tel" required>
+                  <span class="cc-error" role="alert">Ingresa un teléfono válido de 8 dígitos tras +569.</span>
+                </div>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-comuna" class="cc-label">COMUNA / REGIÓN *</label>
+                <select id="cc-comuna" name="comuna" class="cc-select" required>
+                  <option value="" disabled selected>Selecciona tu comuna o región</option>
+                </select>
+                <span class="cc-error" role="alert">Selecciona tu comuna o región.</span>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-mensaje" class="cc-label">MENSAJE *</label>
+                <textarea id="cc-mensaje" name="mensaje" class="cc-textarea" placeholder="Cuéntanos sobre tu espacio, estilo deseado o plazos estimados..." required></textarea>
+                <span class="cc-error" role="alert">Cuéntanos brevemente sobre tu proyecto (mínimo 5 caracteres).</span>
+              </div>
+
+              <div class="cc-submit-wrap">
+                <button type="submit" class="cc-submit">CONVERSEMOS</button>
+              </div>
+
+              <p class="cc-note">Respondemos personalmente dentro de las próximas 48 horas hábiles.</p>
+              <p class="cc-privacy">Tu información se utiliza únicamente para preparar tu asesoría y cotización a medida.</p>
+
+              <div id="cc-feedback" class="cc-feedback" role="status" aria-live="polite">
+                <p class="cc-feedback-title">Resumen listo para enviar por WhatsApp</p>
+                <p class="cc-feedback-text">Preparamos el detalle de tu proyecto. Si la ventana no se abrió automáticamente, continúa desde este enlace:</p>
+                <a id="cc-feedback-link" href="#" class="ed-btn ed-btn-outline" target="_blank" rel="noopener noreferrer">ABRIR EN WHATSAPP</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER OSCURO (#2E1A10 + HAIRLINES) -->
+  <footer class="ed-footer">
+    <div class="ed-footer-band">
+      <div>
+        <span class="ed-footer-label">UBICACIÓN</span>
+        <p class="ed-footer-value">Santiago, Chile</p>
+      </div>
+      <div>
+        <span class="ed-footer-label">TELÉFONO</span>
+        <a id="footer-phone" href="#" class="ed-footer-value" target="_blank" rel="noopener noreferrer">+56 9 8765 4321</a>
+      </div>
+      <div>
+        <span class="ed-footer-label">EMAIL</span>
+        <a id="footer-email" href="#" class="ed-footer-value">contacto@innovohogar.cl</a>
+      </div>
+      <div>
+        <span class="ed-footer-label">INSTAGRAM</span>
+        <a id="footer-instagram" href="#" class="ed-footer-value" target="_blank" rel="noopener noreferrer">@innovohogar.cl</a>
+      </div>
+    </div>
+
+    <div class="ed-footer-bottom">
+      <svg class="ed-footer-brand-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+        <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #D4B483)"/>
+        <g fill="var(--ih-accent, #D4B483)">
+          <rect x="34.9" y="21" width="3.1" height="3.1"/>
+          <rect x="39.4" y="21" width="3.1" height="3.1"/>
+          <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+          <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+          <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+        </g>
+        <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+      </svg>
+      <nav class="ed-footer-nav" aria-label="Navegación pie de página">
+        <a href="proyectos.html">PORTAFOLIO</a>
+        <a href="servicios.html">SERVICIOS</a>
+        <a href="nosotros.html">NOSOTROS</a>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+      <p class="ed-footer-copy">&copy; <span id="footer-year">2026</span> INNOVO HOGAR. TODOS LOS DERECHOS RESERVADOS.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/editorial-home.js"></script>
+</body>
+</html>

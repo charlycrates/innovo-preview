@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" fill="none" color="#18130D" aria-hidden="true">
+  <!-- Techo a dos aguas + H arquitectónica + ventana 2x2 (trazo fiel al logo original) -->
+  <path class="ih-accent" d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #A68452)"/>
+  <g class="ih-accent" fill="var(--ih-accent, #A68452)">
+    <rect x="34.9" y="21" width="3.1" height="3.1"/>
+    <rect x="39.4" y="21" width="3.1" height="3.1"/>
+    <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+    <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+    <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+  </g>
+  <!-- Pilar I arquitectónico con corte superior en pendiente paralela al techo -->
+  <path class="ih-letter-i" d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+</svg>

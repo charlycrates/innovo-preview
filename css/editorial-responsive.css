@@ -1,0 +1,211 @@
+/* ==========================================================================
+   INNOVO HOGAR — EDITORIAL RESPONSIVE BREAKPOINTS
+   1399px / 1199px / 991px / 767px
+   ========================================================================== */
+
+@media (max-width: 1399px) {
+  :root {
+    --fs-h1: 26px;
+    --fs-h2: 24px;
+  }
+
+  .ed-header-inner {
+    padding: 0 48px;
+  }
+
+  .ed-footer {
+    padding: 0 48px 36px;
+  }
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --fs-h1: 24px;
+    --fs-h2: 22px;
+    --section-pad-y: 96px;
+  }
+
+  .ed-split {
+    grid-template-columns: 1fr 440px;
+    gap: 44px;
+  }
+
+  .ed-studio-grid {
+    grid-template-columns: 1fr 480px;
+    gap: 44px;
+  }
+
+  .ed-contact-grid {
+    grid-template-columns: 1fr 520px;
+    gap: 44px;
+  }
+
+  .ed-break-img {
+    height: 560px;
+  }
+}
+
+@media (max-width: 991px) {
+  :root {
+    --fs-h1: 22px;
+    --fs-h2: 21px;
+    --section-pad-y: 84px;
+  }
+
+  .ed-header-inner {
+    padding: 0 40px;
+  }
+
+  .ed-nav {
+    display: none;
+  }
+
+  .ed-menu-toggle {
+    display: inline-flex;
+  }
+
+  .ed-split,
+  .ed-studio-grid,
+  .ed-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .ed-ba-column,
+  .ed-studio-photo {
+    margin: 0 auto;
+  }
+
+  .ed-contact-lead {
+    padding-top: 0;
+    text-align: center;
+  }
+
+  .ed-contact-rule {
+    margin: 0 auto 20px;
+  }
+
+  .ed-contact-title {
+    margin: 0 auto;
+  }
+
+  .ed-break-img {
+    height: 460px;
+  }
+
+  .ed-footer {
+    padding: 0 40px 32px;
+  }
+
+  .ed-footer-band {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --fs-body: 17px;
+    --lh-body: 1.75;
+    --fs-h1: 20px;
+    --fs-h2: 20px;
+    --fs-contact-h2: 28px;
+    --fs-btn: 11px;
+    --section-pad-y: 68px;
+  }
+
+  body,
+  .ed-body-copy {
+    font-family: var(--font-serif-alt);
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+  }
+
+  .ed-header-inner {
+    padding: 0 24px;
+  }
+
+  .ed-brand {
+    font-size: 16px;
+    letter-spacing: 0.2em;
+    gap: 10px;
+  }
+
+  .ed-brand-mark {
+    width: 38px;
+    height: 34px;
+  }
+
+  .ed-hero-title {
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    max-width: 330px;
+  }
+
+  .ed-mobile-link {
+    font-size: 20px;
+    letter-spacing: 4px;
+  }
+
+  .ed-intro-block {
+    margin-bottom: 64px;
+  }
+
+  .ed-accordion-trigger {
+    padding: 20px 12px;
+    font-size: 15px;
+  }
+
+  .ed-accordion-panel-inner p {
+    padding: 0 12px 20px;
+  }
+
+  .ed-break-img {
+    height: 340px;
+  }
+
+  .ed-ig-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .ed-marquee .swiper-slide {
+    padding: 0 32px;
+    height: 84px;
+  }
+
+  .ed-brand-svg {
+    height: 28px;
+  }
+
+  .cc-card {
+    padding: 32px 22px;
+  }
+
+  .cc-chips {
+    gap: 8px;
+  }
+
+  .cc-row-2 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cc-submit {
+    width: 100%;
+  }
+
+  .ed-footer {
+    padding: 0 24px 28px;
+  }
+
+  .ed-footer-band {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 40px 0;
+  }
+
+  .ed-footer-nav {
+    gap: 18px;
+  }
+}

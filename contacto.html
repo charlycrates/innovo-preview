@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Innovo Hogar Santiago</title>
+  <meta name="description" content="Conversemos sobre tu proyecto de cocina a medida o mobiliario arquitectónico en Santiago. Coordina una visita técnica sin costo con Innovo Hogar.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232E1A10'/%3E%3Cg transform='translate(0,4)'%3E%3Cpath d='M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z' fill='%23D4B483'/%3E%3Crect x='34.9' y='21' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='39.4' y='21' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='34.9' y='25.5' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='39.4' y='25.5' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Cpath d='M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z' fill='%23D4B483'/%3E%3Cpath d='M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z' fill='%23F6F1E9'/%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacto | Innovo Hogar">
+  <meta property="og:description" content="Cada proyecto parte de una conversación. Agenda tu asesoría y visita técnica en Santiago con Innovo Hogar.">
+  <meta property="og:image" content="assets/img/editorial/hero-01.webp">
+
+  <!-- Tipografías Editoriales (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=Inter+Tight:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+
+  <!-- Librerías de Movimiento (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <!-- Sistema Editorial Innovo Hogar -->
+  <link rel="stylesheet" href="css/editorial-tokens.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/editorial-pages.css">
+  <link rel="stylesheet" href="css/editorial-responsive.css">
+</head>
+<body>
+
+  <!-- 1. HEADER FIJO MINIMALISTA (77px) -->
+  <header id="ed-header" class="ed-header">
+    <div class="ed-header-inner">
+      <a href="index.html" class="ed-brand" aria-label="Innovo Hogar Inicio">
+        <svg class="ed-brand-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+          <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #D4B483)"/>
+          <g fill="var(--ih-accent, #D4B483)">
+            <rect x="34.9" y="21" width="3.1" height="3.1"/>
+            <rect x="39.4" y="21" width="3.1" height="3.1"/>
+            <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+            <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+            <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+          </g>
+          <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+        </svg>
+        <span>INNOVO HOGAR<sup>®</sup></span>
+      </a>
+
+      <nav class="ed-nav" aria-label="Navegación principal">
+        <a href="index.html" class="ed-nav-link">INICIO</a>
+        <a href="proyectos.html" class="ed-nav-link">PORTAFOLIO</a>
+        <a href="nosotros.html" class="ed-nav-link">NOSOTROS</a>
+        <a href="contacto.html" class="ed-nav-link is-active" aria-current="page">CONTACTO</a>
+      </nav>
+
+      <button type="button" id="ed-menu-toggle" class="ed-menu-toggle" aria-controls="ed-mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span id="ed-menu-label" class="ed-menu-label">menú</span>
+        <span class="ed-menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- OVERLAY MENÚ MÓVIL FULL-SCREEN -->
+  <div id="ed-mobile-menu" class="ed-mobile-menu" aria-hidden="true">
+    <nav class="ed-mobile-nav" aria-label="Menú de navegación móvil">
+      <a href="index.html" class="ed-mobile-link">INICIO</a>
+      <a href="proyectos.html" class="ed-mobile-link">PORTAFOLIO</a>
+      <a href="nosotros.html" class="ed-mobile-link">NOSOTROS</a>
+      <a href="contacto.html" class="ed-mobile-link" aria-current="page">CONTACTO</a>
+    </nav>
+  </div>
+
+  <main class="ed-main">
+
+    <!-- HERO EDITORIAL CORTO (62vh, SIN CTA) -->
+    <section class="ed-hero ed-hero--short" aria-label="Contacto Innovo Hogar">
+      <img
+        src="assets/img/editorial/hero-01.webp"
+        alt="Cocina abierta a medida con isla central en piedra veteada clara, columnas en nogal y campana isla"
+        fetchpriority="high"
+      >
+      <div class="ed-hero-scrim ed-hero-scrim--top" aria-hidden="true"></div>
+      <div class="ed-hero-content">
+        <h1 class="ed-hero-title">HABLEMOS DE TU PROYECTO</h1>
+      </div>
+    </section>
+
+    <!-- STANDFIRST EDITORIAL -->
+    <section class="ed-standfirst-band" aria-label="Introducción de contacto">
+      <p class="ed-standfirst" data-aos="fade-up">
+        Cada proyecto parte de una conversación. Trabajamos con un número acotado de obras en paralelo para cuidar cada detalle del diseño, fabricación e instalación.
+      </p>
+    </section>
+
+    <!-- TARJETA DE FORMULARIO CENTRADA (760px SOBRE #F6F1E9) -->
+    <section id="contacto" class="ed-contact-page-card" aria-label="Formulario de contacto y asesoría">
+      <div class="cc-card" data-aos="fade-up">
+        <form id="ed-contact-form" novalidate>
+          <div class="cc-group" data-group="servicio" role="radiogroup" aria-labelledby="cc-label-servicio">
+            <span id="cc-label-servicio" class="cc-label">QUÉ TIENES EN MENTE? *</span>
+            <div class="cc-chips">
+              <label class="cc-chip">
+                <input type="radio" name="servicio" value="Remodelación integral de cocina">
+                <span>Remodelación integral de cocina</span>
+              </label>
+              <label class="cc-chip">
+                <input type="radio" name="servicio" value="Mobiliario de cocina a medida">
+                <span>Mobiliario de cocina a medida</span>
+              </label>
+              <label class="cc-chip">
+                <input type="radio" name="servicio" value="Closet o mueble especial">
+                <span>Closet o mueble especial</span>
+              </label>
+            </div>
+            <span class="cc-error" role="alert">Selecciona una opción para tu proyecto.</span>
+          </div>
+
+          <div class="cc-group" data-group="tamano" role="radiogroup" aria-labelledby="cc-label-tamano">
+            <span id="cc-label-tamano" class="cc-label">QUÉ TAMAÑO APROXIMADO TIENE TU ESPACIO? *</span>
+            <div class="cc-chips cc-chips--two">
+              <label class="cc-chip">
+                <input type="radio" name="tamano" value="Menos de 10 m²">
+                <span>Menos de 10 m²</span>
+              </label>
+              <label class="cc-chip">
+                <input type="radio" name="tamano" value="10 a 18 m²">
+                <span>10 a 18 m²</span>
+              </label>
+              <label class="cc-chip">
+                <input type="radio" name="tamano" value="18 a 30 m²">
+                <span>18 a 30 m²</span>
+              </label>
+              <label class="cc-chip">
+                <input type="radio" name="tamano" value="Más de 30 m²">
+                <span>Más de 30 m²</span>
+              </label>
+            </div>
+            <span class="cc-error" role="alert">Indica una superficie aproximada para orientar tu proyecto.</span>
+          </div>
+
+          <div class="cc-group">
+            <label for="cc-nombre" class="cc-label">NOMBRE Y APELLIDO *</label>
+            <input type="text" id="cc-nombre" name="nombre" class="cc-input" placeholder="Ej. Camila Rojas" autocomplete="name" required>
+            <span class="cc-error" role="alert">Ingresa tu nombre y apellido.</span>
+          </div>
+
+          <div class="cc-row-2">
+            <div class="cc-group">
+              <label for="cc-email" class="cc-label">CORREO ELECTRÓNICO *</label>
+              <input type="email" id="cc-email" name="email" class="cc-input" placeholder="tu@correo.cl" autocomplete="email" required>
+              <span class="cc-error" role="alert">Ingresa un correo electrónico válido.</span>
+            </div>
+
+            <div class="cc-group">
+              <label for="cc-telefono" class="cc-label">TELÉFONO *</label>
+              <input type="tel" id="cc-telefono" name="telefono" class="cc-input" value="+569 " placeholder="+569 8765 4321" autocomplete="tel" required>
+              <span class="cc-error" role="alert">Ingresa un teléfono válido de 8 dígitos tras +569.</span>
+            </div>
+          </div>
+
+          <div class="cc-group">
+            <label for="cc-comuna" class="cc-label">COMUNA / REGIÓN *</label>
+            <select id="cc-comuna" name="comuna" class="cc-select" required>
+              <option value="" disabled selected>Selecciona tu comuna o región</option>
+            </select>
+            <span class="cc-error" role="alert">Selecciona tu comuna o región.</span>
+          </div>
+
+          <div class="cc-group">
+            <label for="cc-mensaje" class="cc-label">MENSAJE *</label>
+            <textarea id="cc-mensaje" name="mensaje" class="cc-textarea" placeholder="Cuéntanos sobre tu espacio, estilo deseado o plazos estimados..." required></textarea>
+            <span class="cc-error" role="alert">Cuéntanos brevemente sobre tu proyecto (mínimo 5 caracteres).</span>
+          </div>
+
+          <div class="cc-submit-wrap">
+            <button type="submit" class="cc-submit">CONVERSEMOS</button>
+          </div>
+
+          <p class="cc-note">Respondemos personalmente dentro de las próximas 48 horas hábiles.</p>
+          <p class="cc-privacy">Tu información se utiliza únicamente para preparar tu asesoría y cotización a medida.</p>
+
+          <div id="cc-feedback" class="cc-feedback" role="status" aria-live="polite">
+            <p class="cc-feedback-title">Resumen listo para enviar por WhatsApp</p>
+            <p class="cc-feedback-text">Preparamos el detalle de tu proyecto. Si la ventana no se abrió automáticamente, continúa desde este enlace:</p>
+            <a id="cc-feedback-link" href="#" class="ed-btn ed-btn-outline" target="_blank" rel="noopener noreferrer">ABRIR EN WHATSAPP</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- NOTA EDITORIAL POST-FORMULARIO (720px) -->
+    <section class="ed-essay" aria-label="Qué pasa después de que escribes">
+      <div class="ed-essay-inner" data-aos="fade-up">
+        <div class="ed-essay-dash" aria-hidden="true"></div>
+        <h2 class="ed-essay-title">¿Qué pasa después de que escribes?</h2>
+        <p class="ed-body-copy">
+          Revisamos personalmente cada mensaje dentro de las próximas 48 horas hábiles para comprender el alcance de tu cocina o vestidor, resolver tus primeras inquietudes y validar disponibilidad de agenda según tu comuna y fechas estimadas.
+        </p>
+        <p class="ed-body-copy">
+          Cuando avanzamos a la etapa de estudio, coordinamos una visita técnica de levantamiento con láser sin costo dentro de la Región Metropolitana. En terreno registramos medidas milimétricas, plomos de muro, luz natural e instalaciones existentes de agua, gas y electricidad.
+        </p>
+        <p class="ed-body-copy">
+          A partir de ese diagnóstico preparamos el modelado 3D fotorrealista de tu proyecto junto a una propuesta de materiales nobles y presupuesto desglosado con fecha de entrega por escrito, para que valides cada decisión antes de iniciar la fabricación en nuestro taller propio.
+        </p>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES (ACORDEÓN HAIRLINE 650px) -->
+    <section class="ed-faq-section" id="preguntas-frecuentes" aria-label="Preguntas frecuentes">
+      <div class="ed-container">
+        <h2 class="ed-section-title" data-aos="fade-up">PREGUNTAS FRECUENTES</h2>
+
+        <div class="ed-accordion" data-aos="fade-up">
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-faq-btn-1" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-faq-panel-1">
+              <span>¿COBRAN POR LA VISITA TÉCNICA DE LEVANTAMIENTO EN SANTIAGO?</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-faq-panel-1" class="ed-accordion-panel" role="region" aria-labelledby="ed-faq-btn-1">
+              <div class="ed-accordion-panel-inner">
+                <p>No. La visita técnica inicial para toma de medidas con láser y asesoría en terreno dentro de las comunas del Gran Santiago y Chicureo es completamente sin costo y sin compromiso de compra.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-faq-btn-2" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-faq-panel-2">
+              <span>¿CUÁNTO TIEMPO DEMORA LA FABRICACIÓN E INSTALACIÓN DE UNA COCINA?</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-faq-panel-2" class="ed-accordion-panel" role="region" aria-labelledby="ed-faq-btn-2">
+              <div class="ed-accordion-panel-inner">
+                <p>El tiempo promedio de fabricación en nuestro taller propio es de 15 a 25 días hábiles una vez aprobado el diseño 3D. El montaje en terreno en tu hogar suele tomar entre 2 y 4 días hábiles gracias a que los módulos llegan premontados de taller.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-faq-btn-3" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-faq-panel-3">
+              <span>¿PUEDO VER UN RENDER 3D DE MI COCINA ANTES DE FABRICARLA?</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-faq-panel-3" class="ed-accordion-panel" role="region" aria-labelledby="ed-faq-btn-3">
+              <div class="ed-accordion-panel-inner">
+                <p>Sí. Es parte central de nuestro método. Desarrollamos un modelado 3D fotorrealista para que visualices la distribución exacta, las vetas y cubiertas, los contrastes y la iluminación antes de comenzar la producción en taller.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-faq-btn-4" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-faq-panel-4">
+              <span>¿QUÉ GARANTÍA OFRECEN POR LOS MUEBLES Y CUBIERTAS?</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-faq-panel-4" class="ed-accordion-panel" role="region" aria-labelledby="ed-faq-btn-4">
+              <div class="ed-accordion-panel-inner">
+                <p>Entregamos una garantía de 5 años por escrito que cubre desajustes mecánicos de bisagras, correderas y armado estructural. Además, las cubiertas de cuarzo y piedra sinterizada cuentan con su garantía de fábrica de hasta 10 y 25 años según el fabricante.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-faq-btn-5" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-faq-panel-5">
+              <span>¿QUÉ FORMAS DE PAGO TIENEN DISPONIBLES?</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-faq-panel-5" class="ed-accordion-panel" role="region" aria-labelledby="ed-faq-btn-5">
+              <div class="ed-accordion-panel-inner">
+                <p>Trabajamos con transferencia bancaria por etapas (anticipo al inicio para insumos y saldo contra entrega conforme) y pago con tarjeta de crédito en cuotas sin interés mediante WebPay / Transbank.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER OSCURO (#2E1A10 + HAIRLINES) -->
+  <footer class="ed-footer ed-footer--standalone">
+    <div class="ed-footer-band">
+      <div>
+        <span class="ed-footer-label">UBICACIÓN</span>
+        <p class="ed-footer-value">Santiago, Chile</p>
+      </div>
+      <div>
+        <span class="ed-footer-label">TELÉFONO</span>
+        <a id="footer-phone" href="#" class="ed-footer-value" target="_blank" rel="noopener noreferrer">+56 9 8765 4321</a>
+      </div>
+      <div>
+        <span class="ed-footer-label">EMAIL</span>
+        <a id="footer-email" href="#" class="ed-footer-value">contacto@innovohogar.cl</a>
+      </div>
+      <div>
+        <span class="ed-footer-label">INSTAGRAM</span>
+        <a id="footer-instagram" href="#" class="ed-footer-value" target="_blank" rel="noopener noreferrer">@innovohogar.cl</a>
+      </div>
+    </div>
+
+    <div class="ed-footer-bottom">
+      <svg class="ed-footer-brand-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+        <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #D4B483)"/>
+        <g fill="var(--ih-accent, #D4B483)">
+          <rect x="34.9" y="21" width="3.1" height="3.1"/>
+          <rect x="39.4" y="21" width="3.1" height="3.1"/>
+          <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+          <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+          <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+        </g>
+        <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+      </svg>
+      <nav class="ed-footer-nav" aria-label="Navegación pie de página">
+        <a href="proyectos.html">PORTAFOLIO</a>
+        <a href="servicios.html">SERVICIOS</a>
+        <a href="nosotros.html">NOSOTROS</a>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+      <p class="ed-footer-copy">&copy; <span id="footer-year">2026</span> INNOVO HOGAR. TODOS LOS DERECHOS RESERVADOS.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/editorial-home.js"></script>
+</body>
+</html>

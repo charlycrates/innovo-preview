@@ -1,0 +1,76 @@
+/* ==========================================================================
+   INNOVO HOGAR — EDITORIAL DESIGN SYSTEM TOKENS
+   Monografía Arquitectónica (Papel Cálido #F6F1E9 + Espresso #2E1A10)
+   ========================================================================== */
+
+:root {
+  /* Superficies y Fondos */
+  --bg-paper: #F6F1E9;
+  --bg-sand: #EFE7D6;
+  --bg-espresso: #2E1A10;
+  --bg-card: #F2EAD9;
+  --bg-input: #FEFBF2;
+  --bg-accordion-hover: #F9F6EE;
+  --bg-tab-active: rgba(24, 19, 13, 0.07);
+  --bg-submit: #3A2415;
+  --bg-submit-hover: #24140B;
+  --bg-header-scroll: rgba(246, 241, 233, 0.92);
+  --bg-hero-btn: rgba(246, 241, 233, 0.08);
+  --bg-hero-btn-hover: rgba(246, 241, 233, 0.16);
+
+  /* Tintas y Jerarquía */
+  --ink-primary: #18130D;
+  --ink-secondary: rgba(24, 19, 13, 0.72);
+  --ink-muted: rgba(24, 19, 13, 0.52);
+  --ink-light: rgba(24, 19, 13, 0.32);
+  --ink-nav-scroll: #6B5D4D;
+  --ink-label: #6B5744;
+  --ink-input: #3A2B20;
+  --ink-on-dark: #F6F1E9;
+  --ink-on-dark-warm: #F2EAD9;
+  --ink-on-dark-90: rgba(246, 241, 233, 0.9);
+  --ink-on-dark-80: rgba(246, 241, 233, 0.8);
+  --ink-on-dark-60: rgba(246, 241, 233, 0.6);
+  --ink-on-dark-35: rgba(246, 241, 233, 0.35);
+  --accent-hover: #8C3A27;
+  --accent-brass: #A68452;
+  --accent-champagne: #D4B483;
+
+  /* Líneas Finas (Hairlines) */
+  --line: rgba(207, 192, 165, 0.55);
+  --line-light: rgba(207, 192, 165, 0.35);
+  --line-header-top: rgba(246, 241, 233, 0.1);
+  --line-header-scroll: rgba(24, 19, 13, 0.12);
+  --line-hero-btn: rgba(246, 241, 233, 0.35);
+  --line-input: #C9B99F;
+  --line-chip: #D3C6B3;
+  --line-dark: rgba(246, 241, 233, 0.16);
+
+  /* Familias Tipográficas */
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-serif-alt: "EB Garamond", Georgia, serif;
+  --font-ui: "Jost", "Helvetica Neue", Helvetica, sans-serif;
+  --font-micro: "Inter Tight", "Helvetica Neue", Helvetica, sans-serif;
+
+  /* Escala Tipográfica Desktop */
+  --fs-body: 18px;
+  --lh-body: 1.85;
+  --fs-h1: 28px;
+  --ls-h1: 3.5px;
+  --fs-h2: 25px;
+  --ls-h2: 2.5px;
+  --fs-contact-h2: 38px;
+  --fs-btn: 12px;
+  --ls-btn: 2.5px;
+
+  /* Geometría y Layout */
+  --radius-none: 0px;
+  --radius-card: 2px;
+  --header-height: 77px;
+  --container-max: 1200px;
+  --section-pad-y: 112px;
+
+  /* Transiciones */
+  --ease-editorial: 0.3s ease-in-out;
+  --ease-slow: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}

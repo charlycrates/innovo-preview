@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" fill="none">
+  <title>Innovo Hogar — Imagotipo Oficial (Versión Fondos Oscuros)</title>
+  <!-- Isotipo IH centrado -->
+  <g transform="translate(160.4, 18) scale(1.55)">
+    <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="#D4B483"/>
+    <g fill="#D4B483">
+      <rect x="34.9" y="21" width="3.1" height="3.1"/>
+      <rect x="39.4" y="21" width="3.1" height="3.1"/>
+      <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+      <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+      <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+    </g>
+    <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="#F6F1E9"/>
+  </g>
+
+  <!-- Wordmark INNOVO HOGAR -->
+  <text x="210" y="142" text-anchor="middle" font-family="Jost, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="4">
+    <tspan fill="#D4B483">INNOVO</tspan><tspan fill="#F6F1E9"> HOGAR</tspan>
+  </text>
+
+  <!-- Regla horizontal con punto central -->
+  <line x1="60" y1="160" x2="360" y2="160" stroke="#D4B483" stroke-width="1.2"/>
+  <circle cx="210" cy="160" r="3" fill="#D4B483"/>
+
+  <!-- Eslogan -->
+  <text x="210" y="186" text-anchor="middle" font-family="Jost, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="300" letter-spacing="1.2" fill="#E8DFD1">
+    Tu espacio, nuestra experiencia
+  </text>
+</svg>

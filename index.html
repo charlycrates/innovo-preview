@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Innovo Hogar | Diseño, Fabricación y Remodelación de Cocinas a Medida</title>
+  <meta name="description" content="Innovo Hogar — Tu espacio, nuestra experiencia. Diseño, fabricación en taller propio y remodelación de cocinas, quinchos, vestidores y vanitorios a medida en Santiago de Chile.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232E1A10'/%3E%3Cg transform='translate(0,4)'%3E%3Cpath d='M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z' fill='%23D4B483'/%3E%3Crect x='34.9' y='21' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='39.4' y='21' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='34.9' y='25.5' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='39.4' y='25.5' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Cpath d='M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z' fill='%23D4B483'/%3E%3Cpath d='M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z' fill='%23F6F1E9'/%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Innovo Hogar | Cocinas a Medida en Santiago">
+  <meta property="og:description" content="Diseño, fabricación y remodelación de cocinas a medida con taller propio en Santiago de Chile.">
+  <meta property="og:image" content="assets/img/editorial/hero-01.webp">
+
+  <!-- Tipografías Editoriales (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=Inter+Tight:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+
+  <!-- Librerías de Movimiento (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <!-- Sistema Editorial Innovo Hogar -->
+  <link rel="stylesheet" href="css/editorial-tokens.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/editorial-responsive.css">
+</head>
+<body>
+
+  <!-- 0. CORTINA DE INTRO GSAP -->
+  <div id="intro-curtain" class="intro-curtain">
+    <div class="intro-lockup">
+      <svg class="intro-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+        <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #A68452)"/>
+        <g fill="var(--ih-accent, #A68452)">
+          <rect x="34.9" y="21" width="3.1" height="3.1"/>
+          <rect x="39.4" y="21" width="3.1" height="3.1"/>
+          <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+          <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+          <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+        </g>
+        <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+      </svg>
+      <div id="intro-logo" class="intro-logo">INNOVO HOGAR®</div>
+      <span class="intro-rule" aria-hidden="true"></span>
+      <p class="intro-tagline">Tu espacio, nuestra experiencia</p>
+    </div>
+  </div>
+
+  <!-- 1. HEADER FIJO MINIMALISTA (77px) -->
+  <header id="ed-header" class="ed-header">
+    <div class="ed-header-inner">
+      <a href="index.html" class="ed-brand" aria-label="Innovo Hogar Inicio">
+        <svg class="ed-brand-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+          <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #D4B483)"/>
+          <g fill="var(--ih-accent, #D4B483)">
+            <rect x="34.9" y="21" width="3.1" height="3.1"/>
+            <rect x="39.4" y="21" width="3.1" height="3.1"/>
+            <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+            <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+            <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+          </g>
+          <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+        </svg>
+        <span>INNOVO HOGAR<sup>®</sup></span>
+      </a>
+
+      <nav class="ed-nav" aria-label="Navegación principal">
+        <a href="index.html" class="ed-nav-link is-active" aria-current="page">INICIO</a>
+        <a href="proyectos.html" class="ed-nav-link">PORTAFOLIO</a>
+        <a href="nosotros.html" class="ed-nav-link">NOSOTROS</a>
+        <a href="contacto.html" class="ed-nav-link">CONTACTO</a>
+      </nav>
+
+      <button type="button" id="ed-menu-toggle" class="ed-menu-toggle" aria-controls="ed-mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span id="ed-menu-label" class="ed-menu-label">menú</span>
+        <span class="ed-menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- OVERLAY MENÚ MÓVIL FULL-SCREEN -->
+  <div id="ed-mobile-menu" class="ed-mobile-menu" aria-hidden="true">
+    <nav class="ed-mobile-nav" aria-label="Menú de navegación móvil">
+      <a href="index.html" class="ed-mobile-link" aria-current="page">INICIO</a>
+      <a href="proyectos.html" class="ed-mobile-link">PORTAFOLIO</a>
+      <a href="nosotros.html" class="ed-mobile-link">NOSOTROS</a>
+      <a href="contacto.html" class="ed-mobile-link">CONTACTO</a>
+    </nav>
+  </div>
+
+  <!-- CONTENIDO EDITORIAL (10 BANDAS) -->
+  <main class="ed-main">
+
+    <!-- BANDA 1: HERO FULL-BLEED (100vh) -->
+    <section class="ed-hero" aria-label="Cocinas a medida Innovo Hogar">
+      <div class="swiper ed-hero-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide ed-hero-slide">
+            <img src="assets/img/editorial/hero-01.webp" alt="Cocina abierta a medida con isla central en piedra veteada clara, columnas en nogal y campana isla" fetchpriority="high">
+          </div>
+          <div class="swiper-slide ed-hero-slide">
+            <img src="assets/img/editorial/hero-02.webp" alt="Cocina moderna en grafito mate con isla en cascada oscura retroiluminada en madera cálida">
+          </div>
+          <div class="swiper-slide ed-hero-slide">
+            <img src="assets/img/editorial/hero-03.webp" alt="Cocina amplia en roble natural con cubiertas de cuarzo blanco, doble isla y respaldo iluminado">
+          </div>
+          <div class="swiper-slide ed-hero-slide">
+            <img src="assets/img/editorial/hero-04.webp" alt="Cocina en galería con mobiliario de piso a cielo en tono roble claro lavado y cubierta Calacatta">
+          </div>
+        </div>
+      </div>
+
+      <div class="ed-hero-scrim" aria-hidden="true"></div>
+
+      <div class="ed-hero-content">
+        <h1 class="ed-hero-title">DISEÑO, FABRICACIÓN Y REMODELACIÓN DE COCINAS A MEDIDA.</h1>
+        <a href="#contacto" class="ed-btn ed-btn-hero">HABLEMOS DE TU PROYECTO</a>
+      </div>
+
+      <div class="swiper-pagination ed-hero-pagination" aria-label="Paginación de fotografías principales"></div>
+    </section>
+
+    <!-- BANDA 2: INTRO EDITORIAL + CARRUSEL DE PROYECTOS (4:5) -->
+    <section class="ed-section" id="proyectos">
+      <div class="ed-container">
+        <div class="ed-intro-block" data-aos="fade-up">
+          <h2 class="ed-section-title">ARQUITECTURA, OFICIO Y EJECUCIÓN INTEGRAL</h2>
+          <p class="ed-body-copy">
+            En Innovo Hogar proyectamos cocinas que dialogan con la arquitectura, la luz natural y la vida cotidiana de cada casa. Acompañamos cada encargo desde el levantamiento técnico y el modelado 3D hasta la fabricación en nuestro taller propio en Santiago, cuidando proporciones, ensambles y materiales hechos para perdurar.
+          </p>
+          <a href="proyectos.html" class="ed-btn ed-btn-outline">VER PORTAFOLIO</a>
+        </div>
+
+        <div class="ed-projects-wrap" data-aos="fade-up">
+          <div class="swiper ed-projects-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <a href="proyecto.html?id=nogal-marmol" class="ed-project-card">
+                  <img src="assets/img/editorial/proj-chicureo.webp" alt="Proyecto Cocina Nogal y Mármol: isla de piedra veteada, columnas en nogal y comedor integrado" loading="lazy">
+                  <span class="ed-project-label">NOGAL &amp; MÁRMOL</span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="proyecto.html?id=grafito-roble" class="ed-project-card">
+                  <img src="assets/img/editorial/proj-apoquindo.webp" alt="Proyecto Cocina Grafito y Roble: cubierta en piedra oscura e isla con nicho retroiluminado" loading="lazy">
+                  <span class="ed-project-label">GRAFITO &amp; ROBLE</span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="proyecto.html?id=roble-cuarzo" class="ed-project-card">
+                  <img src="assets/img/editorial/proj-manquehue.webp" alt="Proyecto Cocina Roble y Cuarzo: península blanca e iluminación cálida sobre cubierta de trabajo" loading="lazy">
+                  <span class="ed-project-label">ROBLE &amp; CUARZO</span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="proyecto.html?id=nordica-hormigon" class="ed-project-card">
+                  <img src="assets/img/editorial/proj-ladehesa.webp" alt="Proyecto Cocina Nórdica y Hormigón: doble frente en roble claro lavado y módulo de desayuno" loading="lazy">
+                  <span class="ed-project-label">NÓRDICA &amp; HORMIGÓN</span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="proyecto.html?id=quincho-exterior" class="ed-project-card">
+                  <img src="assets/img/editorial/proj-penalolen.webp" alt="Proyecto Quincho Arquitectónico: muro negro acanalado, cielo en madera y muebles en roble" loading="lazy">
+                  <span class="ed-project-label">QUINCHO EXTERIOR</span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="proyecto.html?id=vanitorio-closet" class="ed-project-card">
+                  <img src="assets/img/editorial/proj-nunoa.webp" alt="Proyecto Baño, Vestidor y Bar: vanitorio suspendido en topo mate con espejo LED y listonería" loading="lazy">
+                  <span class="ed-project-label">BAÑO &amp; VESTIDOR</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-swiper-controls">
+            <div class="ed-swiper-progress" aria-hidden="true">
+              <div id="ed-projects-progress" class="ed-swiper-progress-fill"></div>
+            </div>
+            <div class="ed-swiper-bar">
+              <span class="ed-swiper-fraction" aria-live="polite">
+                <strong id="ed-projects-current">01</strong> / <span id="ed-projects-total">06</span>
+              </span>
+              <div class="ed-swiper-arrows">
+                <button type="button" id="ed-projects-prev" class="ed-arrow-btn" aria-label="Proyecto anterior">
+                  <svg width="24" height="12" viewBox="0 0 24 12" fill="none" aria-hidden="true">
+                    <path d="M23 6H1M6 1L1 6L6 11" stroke="currentColor" stroke-width="1" stroke-linecap="square"/>
+                  </svg>
+                </button>
+                <button type="button" id="ed-projects-next" class="ed-arrow-btn" aria-label="Siguiente proyecto">
+                  <svg width="24" height="12" viewBox="0 0 24 12" fill="none" aria-hidden="true">
+                    <path d="M1 6H23M18 1L23 6L18 11" stroke="currentColor" stroke-width="1" stroke-linecap="square"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDA 3: ANTES & DESPUÉS INTERACTIVO (4:5 + GRAYSCALE) -->
+    <section class="ed-section" id="antes-despues">
+      <div class="ed-container">
+        <div class="ed-split">
+          <div class="ed-split-text" data-aos="fade-up">
+            <h2 class="ed-section-title">ANTES &amp; DESPUÉS</h2>
+            <p class="ed-body-copy">
+              Reordenamos circulaciones, liberamos la entrada de luz natural y transformamos cocinas cerradas en espacios serenos y funcionales. Desliza el control para comparar la obra previa frente al proyecto terminado.
+            </p>
+          </div>
+
+          <div class="ed-ba-column" data-aos="fade-up">
+            <div class="ed-ba-labels" aria-hidden="true">
+              <span>ANTES</span>
+              <span>DESPUÉS</span>
+            </div>
+
+            <div class="ed-ba-stage" data-ba-stage>
+              <img
+                src="assets/img/editorial/ba-lascondes-after.webp"
+                alt="Cocina Las Condes después de la remodelación a medida"
+                class="ed-ba-img ed-ba-after"
+                data-ba-after
+              >
+              <img
+                src="assets/img/editorial/ba-lascondes-before.webp"
+                alt="Cocina Las Condes antes de la remodelación"
+                class="ed-ba-img ed-ba-before"
+                data-ba-before
+              >
+              <div class="ed-ba-divider" aria-hidden="true"></div>
+              <button
+                type="button"
+                class="ed-ba-handle"
+                data-ba-handle
+                role="slider"
+                aria-label="Comparar antes y después"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="50"
+              >
+                <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+                  <path d="M7 2L2 7L7 12M13 2L18 7L13 12" stroke="currentColor" stroke-width="1.15" stroke-linecap="square"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="ed-ba-tabs" role="group" aria-label="Seleccionar transformación antes y después">
+              <button type="button" class="ed-ba-tab is-active" data-ba-project="lascondes" aria-pressed="true">LAS CONDES</button>
+              <button type="button" class="ed-ba-tab" data-ba-project="chicureo" aria-pressed="false">CHICUREO</button>
+              <button type="button" class="ed-ba-tab" data-ba-project="vitacura" aria-pressed="false">VITACURA</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDA 4: ACORDEÓN LO QUE HACEMOS (650px) -->
+    <section class="ed-section" id="proceso">
+      <div class="ed-container">
+        <div class="ed-process-intro" data-aos="fade-up">
+          <h2 class="ed-section-title">LO QUE HACEMOS</h2>
+          <p class="ed-body-copy">
+            Cada cocina nace de un estudio preciso del recinto existente y se materializa sin módulos estándar. <a href="servicios.html" class="ed-inline-link">Conoce el detalle de materiales y proceso</a>.
+          </p>
+        </div>
+
+        <div class="ed-accordion" data-aos="fade-up">
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-acc-btn-1" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-acc-panel-1">
+              <span>1. VISITA Y DIAGNÓSTICO</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-acc-panel-1" class="ed-accordion-panel" role="region" aria-labelledby="ed-acc-btn-1">
+              <div class="ed-accordion-panel-inner">
+                <p>Visitamos tu hogar en Santiago para levantar medidas con láser milimétrico y revisar puntos de agua, gas, electricidad y ventilación. Evaluamos plomos, luz natural y flujos cotidianos para proyectar una distribución armónica desde el inicio.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-acc-btn-2" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-acc-panel-2">
+              <span>2. DISEÑO EN 3D</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-acc-panel-2" class="ed-accordion-panel" role="region" aria-labelledby="ed-acc-btn-2">
+              <div class="ed-accordion-panel-inner">
+                <p>Modelamos tu cocina en render fotorrealista antes de cortar una sola pieza. Validamos contigo proporciones, altura de mesadas, encuentros de piedra, apertura de cajones y temperatura de iluminación con absoluta claridad.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-acc-btn-3" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-acc-panel-3">
+              <span>3. MATERIALES Y PRESUPUESTO</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-acc-panel-3" class="ed-accordion-panel" role="region" aria-labelledby="ed-acc-btn-3">
+              <div class="ed-accordion-panel-inner">
+                <p>Elegimos en conjunto muestras físicas de cuarzos, superficies sinterizadas, tableros hidrófugos de 18 mm, enchapados en madera y herrajes europeos con cierre suave, respaldados por un presupuesto desglosado y fecha de entrega por escrito.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-accordion-item">
+            <button type="button" id="ed-acc-btn-4" class="ed-accordion-trigger" aria-expanded="false" aria-controls="ed-acc-panel-4">
+              <span>4. EJECUCIÓN Y OBRA</span>
+              <span class="ed-accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="ed-acc-panel-4" class="ed-accordion-panel" role="region" aria-labelledby="ed-acc-btn-4">
+              <div class="ed-accordion-panel-inner">
+                <p>Fabricamos y prearmamos cada mueble en nuestro taller propio en Santiago para acortar la intervención en tu casa. Nuestro equipo propio ejecuta la instalación limpia, calibración de frentes y entrega con garantía escrita de 5 años.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ed-process-cta" data-aos="fade-up">
+          <a href="#contacto" class="ed-btn ed-btn-outline">CUÉNTANOS DE TU PROYECTO</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDA 5: PAUSA FOTOGRÁFICA FULL-BLEED (700px) -->
+    <section class="ed-break" aria-label="Pausa fotográfica arquitectónica">
+      <img
+        src="assets/img/editorial/break-fullbleed.webp"
+        alt="Quincho arquitectónico cubierto en muro acanalado negro, cielo de madera natural e iluminación LED perimetral"
+        class="ed-break-img"
+        loading="lazy"
+      >
+    </section>
+
+    <!-- BANDA 6: EL ESTUDIO (SPLIT ESPEJO 4:5) -->
+    <section class="ed-section ed-studio" id="estudio">
+      <div class="ed-container">
+        <div class="ed-studio-grid">
+          <div class="ed-studio-text" data-aos="fade-up">
+            <h2 class="ed-section-title">EL ESTUDIO</h2>
+            <p class="ed-body-copy">
+              Somos un estudio de arquitectura interior y carpintería de autor con taller propio de fabricación en Santiago. No tercerizamos el corazón del oficio: cada corte milimétrico, canto térmico y prearmado de prueba se verifica bajo nuestra supervisión directa antes de salir a obra.
+            </p>
+            <p class="ed-body-copy">
+              Acompañamos cada proyecto con trato cercano y transparencia técnica, uniendo el saber maderero con materiales honestos que conservan su nobleza con el paso de los años.
+            </p>
+            <a href="nosotros.html" class="ed-btn ed-btn-outline">CONÓCENOS MÁS</a>
+          </div>
+
+          <div class="ed-studio-photo" data-aos="fade-up">
+            <img
+              src="assets/img/editorial/studio-portrait.webp"
+              alt="Instalador de Innovo Hogar calibrando estantería a medida en roble con iluminación LED lineal integrada"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDA 7: TESTIMONIOS (600px CENTRADO ITALIC) -->
+    <section class="ed-section ed-testimonials" id="testimonios">
+      <div class="ed-container">
+        <div class="ed-testimonials-inner" data-aos="fade-up">
+          <h2 class="ed-section-title">LO QUE DICEN DE NOSOTROS</h2>
+
+          <div class="swiper ed-testimonials-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <blockquote class="ed-testimonial-quote">
+                  “El diseño en 3D nos permitió ajustar cada detalle antes de empezar, y el resultado final superó lo que imaginamos. La isla en roble y cuarzo cambió por completo la forma en que vivimos la casa.”
+                </blockquote>
+                <p class="ed-testimonial-author">Camila R. / Proyecto Chicureo</p>
+              </div>
+              <div class="swiper-slide">
+                <blockquote class="ed-testimonial-quote">
+                  “Teníamos una cocina cerrada de los años noventa y lograron abrirla hacia el comedor con una limpieza admirable. El equipo cumplió los plazos al día y cuidó cada encuentro de cubierta.”
+                </blockquote>
+                <p class="ed-testimonial-author">Rodrigo C. / Proyecto Las Condes</p>
+              </div>
+              <div class="swiper-slide">
+                <blockquote class="ed-testimonial-quote">
+                  “Se percibe de inmediato el respaldo de un taller propio: el calce de la piedra sinterizada, la luz cálida bajo repisas y el cierre suave de cada cajón quedaron calibrados al milímetro.”
+                </blockquote>
+                <p class="ed-testimonial-author">Sofía M. / Proyecto Vitacura</p>
+              </div>
+              <div class="swiper-slide">
+                <blockquote class="ed-testimonial-quote">
+                  “Nos acompañaron desde el levantamiento inicial hasta el último ajuste postventa. Aprovecharon cada rincón con una estética sobria, luminosa y pensada para el uso diario real.”
+                </blockquote>
+                <p class="ed-testimonial-author">Matías V. / Proyecto Ñuñoa</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-swiper-controls">
+            <div class="ed-swiper-progress" aria-hidden="true">
+              <div id="ed-testimonials-progress" class="ed-swiper-progress-fill"></div>
+            </div>
+            <div class="ed-swiper-bar">
+              <span class="ed-swiper-fraction" aria-live="polite">
+                <strong id="ed-testimonials-current">01</strong> / <span id="ed-testimonials-total">04</span>
+              </span>
+              <div class="ed-swiper-arrows">
+                <button type="button" id="ed-testimonials-prev" class="ed-arrow-btn" aria-label="Testimonio anterior">
+                  <svg width="24" height="12" viewBox="0 0 24 12" fill="none" aria-hidden="true">
+                    <path d="M23 6H1M6 1L1 6L6 11" stroke="currentColor" stroke-width="1" stroke-linecap="square"/>
+                  </svg>
+                </button>
+                <button type="button" id="ed-testimonials-next" class="ed-arrow-btn" aria-label="Siguiente testimonio">
+                  <svg width="24" height="12" viewBox="0 0 24 12" fill="none" aria-hidden="true">
+                    <path d="M1 6H23M18 1L23 6L18 11" stroke="currentColor" stroke-width="1" stroke-linecap="square"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDA 8: INSTAGRAM (GRILLA 3x2 CUADRADA 1:1) -->
+    <section class="ed-section" id="instagram">
+      <div class="ed-container">
+        <div class="ed-ig-intro" data-aos="fade-up">
+          <h2 class="ed-section-title">INSTAGRAM</h2>
+          <p class="ed-body-copy">
+            Detalles de vetas, uniones en taller y entregas recientes en Santiago documentadas día a día.
+          </p>
+        </div>
+
+        <div class="ed-ig-grid" data-aos="fade-up">
+          <a href="#" class="ed-ig-tile" data-ig-link target="_blank" rel="noopener noreferrer" aria-label="Ver vitrina iluminada en nogal en Instagram">
+            <img src="assets/img/editorial/ig-detail-01.webp" alt="Vitrina alta a medida en nogal americano con perfil negro e iluminación LED vertical" loading="lazy">
+          </a>
+          <a href="#" class="ed-ig-tile" data-ig-link target="_blank" rel="noopener noreferrer" aria-label="Ver cocina nogal y comedor integrado en Instagram">
+            <img src="assets/img/editorial/proj-chicureo.webp" alt="Cocina en nogal y mármol con comedor en madera maciza integrado" loading="lazy">
+          </a>
+          <a href="#" class="ed-ig-tile" data-ig-link target="_blank" rel="noopener noreferrer" aria-label="Ver vitrinas superiores iluminadas en Instagram">
+            <img src="assets/img/editorial/ig-detail-02.webp" alt="Vitrinas superiores con vidrio transparente, marco negro y luz LED cálida" loading="lazy">
+          </a>
+          <a href="#" class="ed-ig-tile" data-ig-link target="_blank" rel="noopener noreferrer" aria-label="Ver recorrido de quincho al atardecer en Instagram">
+            <video class="ed-ambient-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/editorial/quincho-video-poster.webp" aria-label="Recorrido al atardecer de quincho arquitectónico con iluminación LED">
+              <source src="assets/video/quincho-reel.mp4" type="video/mp4">
+            </video>
+            <span class="ed-media-badge" aria-hidden="true">REEL</span>
+          </a>
+          <a href="#" class="ed-ig-tile" data-ig-link target="_blank" rel="noopener noreferrer" aria-label="Ver herraje esquinero extraíble en Instagram">
+            <img src="assets/img/editorial/ig-detail-03.webp" alt="Detalle de herraje esquinero giratorio de aprovechamiento interior y bisagras europeas" loading="lazy">
+          </a>
+          <a href="#" class="ed-ig-tile" data-ig-link target="_blank" rel="noopener noreferrer" aria-label="Ver vanitorio suspendido en madera acanalada en Instagram">
+            <img src="assets/img/editorial/proj-nunoa.webp" alt="Vanitorio suspendido a medida con muro acanalado vertical y espejo LED" loading="lazy">
+          </a>
+        </div>
+
+        <div class="ed-ig-cta" data-aos="fade-up">
+          <a href="#" class="ed-btn ed-btn-outline" data-ig-link target="_blank" rel="noopener noreferrer">VISITAR INSTAGRAM</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDA 9: MARQUEE DE MARCAS (LINEAR CONTINUO) -->
+    <section class="ed-brands" aria-label="Marcas y proveedores de herrajes y superficies">
+      <div class="ed-container">
+        <h2 class="ed-section-title" data-aos="fade-up">TRABAJAMOS CON LOS MEJORES</h2>
+      </div>
+
+      <div class="swiper ed-marquee ed-marquee-swiper" aria-hidden="true">
+        <div class="swiper-wrapper">
+          <!-- Set 1 -->
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="106" height="36" viewBox="0 0 106 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="53" y="25" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="22" font-weight="500" letter-spacing="1.5">blum</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="140" height="36" viewBox="0 0 140 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 10H16M10 10V26H16" stroke="currentColor" stroke-width="1.2"/>
+              <text x="79" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="4">HETTICH</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="142" height="36" viewBox="0 0 142 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="71" y="23" text-anchor="middle" fill="currentColor" font-family="'Inter Tight', Jost, sans-serif" font-size="15" font-weight="400" letter-spacing="6">DEKTON</text>
+              <line x1="25" y1="30" x2="117" y2="30" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="164" height="36" viewBox="0 0 164 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="82" y="24" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="19" font-weight="600" letter-spacing="4.5">SILESTONE</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="134" height="36" viewBox="0 0 134 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="11" width="14" height="14" stroke="currentColor" stroke-width="1.15"/>
+              <path d="M11 21V15L15 18.5L19 15V21" stroke="currentColor" stroke-width="1.1"/>
+              <text x="80" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="4">MASISA</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="146" height="36" viewBox="0 0 146 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="12" y1="11" x2="12" y2="25" stroke="currentColor" stroke-width="1.1"/>
+              <text x="80" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="15.5" font-weight="400" letter-spacing="4.5">DUCASSE</text>
+            </svg>
+          </div>
+
+          <!-- Set 2 (duplicado para loop continuo sin saltos) -->
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="106" height="36" viewBox="0 0 106 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="53" y="25" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="22" font-weight="500" letter-spacing="1.5">blum</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="140" height="36" viewBox="0 0 140 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 10H16M10 10V26H16" stroke="currentColor" stroke-width="1.2"/>
+              <text x="79" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="4">HETTICH</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="142" height="36" viewBox="0 0 142 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="71" y="23" text-anchor="middle" fill="currentColor" font-family="'Inter Tight', Jost, sans-serif" font-size="15" font-weight="400" letter-spacing="6">DEKTON</text>
+              <line x1="25" y1="30" x2="117" y2="30" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="164" height="36" viewBox="0 0 164 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="82" y="24" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="19" font-weight="600" letter-spacing="4.5">SILESTONE</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="134" height="36" viewBox="0 0 134 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="11" width="14" height="14" stroke="currentColor" stroke-width="1.15"/>
+              <path d="M11 21V15L15 18.5L19 15V21" stroke="currentColor" stroke-width="1.1"/>
+              <text x="80" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="4">MASISA</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="146" height="36" viewBox="0 0 146 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="12" y1="11" x2="12" y2="25" stroke="currentColor" stroke-width="1.1"/>
+              <text x="80" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="15.5" font-weight="400" letter-spacing="4.5">DUCASSE</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDA 10: CIERRE OSCURO — CONTACTO (#2E1A10 + TARJETA #F2EAD9) -->
+    <section id="contacto" class="ed-contact">
+      <div class="ed-container">
+        <div class="ed-contact-grid">
+          <div class="ed-contact-lead" data-aos="fade-up">
+            <span class="ed-contact-rule" aria-hidden="true"></span>
+            <h2 class="ed-contact-title">TENGAMOS UNA CONVERSACIÓN</h2>
+          </div>
+
+          <div class="cc-card" data-aos="fade-up">
+            <form id="ed-contact-form" novalidate>
+              <div class="cc-group" data-group="servicio" role="radiogroup" aria-labelledby="cc-label-servicio">
+                <span id="cc-label-servicio" class="cc-label">QUÉ TIENES EN MENTE? *</span>
+                <div class="cc-chips">
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Remodelación integral de cocina">
+                    <span>Remodelación integral de cocina</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Mobiliario de cocina a medida">
+                    <span>Mobiliario de cocina a medida</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Closet o mueble especial">
+                    <span>Closet o mueble especial</span>
+                  </label>
+                </div>
+                <span class="cc-error" role="alert">Selecciona una opción para tu proyecto.</span>
+              </div>
+
+              <div class="cc-group" data-group="tamano" role="radiogroup" aria-labelledby="cc-label-tamano">
+                <span id="cc-label-tamano" class="cc-label">QUÉ TAMAÑO APROXIMADO TIENE TU ESPACIO? *</span>
+                <div class="cc-chips cc-chips--two">
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="Menos de 10 m²">
+                    <span>Menos de 10 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="10 a 18 m²">
+                    <span>10 a 18 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="18 a 30 m²">
+                    <span>18 a 30 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="Más de 30 m²">
+                    <span>Más de 30 m²</span>
+                  </label>
+                </div>
+                <span class="cc-error" role="alert">Indica una superficie aproximada para orientar tu proyecto.</span>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-nombre" class="cc-label">NOMBRE Y APELLIDO *</label>
+                <input type="text" id="cc-nombre" name="nombre" class="cc-input" placeholder="Ej. Camila Rojas" autocomplete="name" required>
+                <span class="cc-error" role="alert">Ingresa tu nombre y apellido.</span>
+              </div>
+
+              <div class="cc-row-2">
+                <div class="cc-group">
+                  <label for="cc-email" class="cc-label">CORREO ELECTRÓNICO *</label>
+                  <input type="email" id="cc-email" name="email" class="cc-input" placeholder="tu@correo.cl" autocomplete="email" required>
+                  <span class="cc-error" role="alert">Ingresa un correo electrónico válido.</span>
+                </div>
+
+                <div class="cc-group">
+                  <label for="cc-telefono" class="cc-label">TELÉFONO *</label>
+                  <input type="tel" id="cc-telefono" name="telefono" class="cc-input" value="+569 " placeholder="+569 8765 4321" autocomplete="tel" required>
+                  <span class="cc-error" role="alert">Ingresa un teléfono válido de 8 dígitos tras +569.</span>
+                </div>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-comuna" class="cc-label">COMUNA / REGIÓN *</label>
+                <select id="cc-comuna" name="comuna" class="cc-select" required>
+                  <option value="" disabled selected>Selecciona tu comuna o región</option>
+                </select>
+                <span class="cc-error" role="alert">Selecciona tu comuna o región.</span>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-mensaje" class="cc-label">MENSAJE *</label>
+                <textarea id="cc-mensaje" name="mensaje" class="cc-textarea" placeholder="Cuéntanos sobre tu espacio, estilo deseado o plazos estimados..." required></textarea>
+                <span class="cc-error" role="alert">Cuéntanos brevemente sobre tu proyecto (mínimo 5 caracteres).</span>
+              </div>
+
+              <div class="cc-submit-wrap">
+                <button type="submit" class="cc-submit">CONVERSEMOS</button>
+              </div>
+
+              <p class="cc-note">Respondemos personalmente dentro de las próximas 48 horas hábiles.</p>
+              <p class="cc-privacy">Tu información se utiliza únicamente para preparar tu asesoría y cotización a medida.</p>
+
+              <div id="cc-feedback" class="cc-feedback" role="status" aria-live="polite">
+                <p class="cc-feedback-title">Resumen listo para enviar por WhatsApp</p>
+                <p class="cc-feedback-text">Preparamos el detalle de tu proyecto. Si la ventana no se abrió automáticamente, continúa desde este enlace:</p>
+                <a id="cc-feedback-link" href="#" class="ed-btn ed-btn-outline" target="_blank" rel="noopener noreferrer">ABRIR EN WHATSAPP</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER OSCURO (#2E1A10 + HAIRLINES) -->
+  <footer class="ed-footer">
+    <div class="ed-footer-band">
+      <div>
+        <span class="ed-footer-label">UBICACIÓN</span>
+        <p class="ed-footer-value">Santiago, Chile</p>
+      </div>
+      <div>
+        <span class="ed-footer-label">TELÉFONO</span>
+        <a id="footer-phone" href="#" class="ed-footer-value" target="_blank" rel="noopener noreferrer">+56 9 8765 4321</a>
+      </div>
+      <div>
+        <span class="ed-footer-label">EMAIL</span>
+        <a id="footer-email" href="#" class="ed-footer-value">contacto@innovohogar.cl</a>
+      </div>
+      <div>
+        <span class="ed-footer-label">INSTAGRAM</span>
+        <a id="footer-instagram" href="#" class="ed-footer-value" target="_blank" rel="noopener noreferrer">@innovohogar.cl</a>
+      </div>
+    </div>
+
+    <div class="ed-footer-bottom">
+      <svg class="ed-footer-brand-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+        <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #D4B483)"/>
+        <g fill="var(--ih-accent, #D4B483)">
+          <rect x="34.9" y="21" width="3.1" height="3.1"/>
+          <rect x="39.4" y="21" width="3.1" height="3.1"/>
+          <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+          <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+          <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+        </g>
+        <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+      </svg>
+      <nav class="ed-footer-nav" aria-label="Navegación pie de página">
+        <a href="proyectos.html">PORTAFOLIO</a>
+        <a href="servicios.html">SERVICIOS</a>
+        <a href="nosotros.html">NOSOTROS</a>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+      <p class="ed-footer-copy">&copy; <span id="footer-year">2026</span> INNOVO HOGAR. TODOS LOS DERECHOS RESERVADOS.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/editorial-before-after.js"></script>
+  <script src="js/editorial-home.js"></script>
+</body>
+</html>

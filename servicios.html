@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios y Metodología | Innovo Hogar Santiago</title>
+  <meta name="description" content="Remodelación y diseño de cocinas a medida en Santiago de Chile: levantamiento láser, modelado 3D, materiales nobles y fabricación en taller propio sin intermediarios.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232E1A10'/%3E%3Cg transform='translate(0,4)'%3E%3Cpath d='M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z' fill='%23D4B483'/%3E%3Crect x='34.9' y='21' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='39.4' y='21' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='34.9' y='25.5' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Crect x='39.4' y='25.5' width='3.1' height='3.1' fill='%23D4B483'/%3E%3Cpath d='M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z' fill='%23D4B483'/%3E%3Cpath d='M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z' fill='%23F6F1E9'/%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Servicios y Metodología | Innovo Hogar">
+  <meta property="og:description" content="Diseño arquitectónico, materiales nobles y fabricación en taller propio para cocinas a medida en Santiago.">
+  <meta property="og:image" content="assets/img/editorial/hero-04.webp">
+
+  <!-- Tipografías Editoriales (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=Inter+Tight:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+
+  <!-- Librerías de Movimiento (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <!-- Sistema Editorial Innovo Hogar -->
+  <link rel="stylesheet" href="css/editorial-tokens.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/editorial-pages.css">
+  <link rel="stylesheet" href="css/editorial-responsive.css">
+</head>
+<body>
+
+  <!-- 1. HEADER FIJO MINIMALISTA (77px) -->
+  <header id="ed-header" class="ed-header">
+    <div class="ed-header-inner">
+      <a href="index.html" class="ed-brand" aria-label="Innovo Hogar Inicio">
+        <svg class="ed-brand-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+          <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #D4B483)"/>
+          <g fill="var(--ih-accent, #D4B483)">
+            <rect x="34.9" y="21" width="3.1" height="3.1"/>
+            <rect x="39.4" y="21" width="3.1" height="3.1"/>
+            <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+            <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+            <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+          </g>
+          <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+        </svg>
+        <span>INNOVO HOGAR<sup>®</sup></span>
+      </a>
+
+      <nav class="ed-nav" aria-label="Navegación principal">
+        <a href="index.html" class="ed-nav-link">INICIO</a>
+        <a href="proyectos.html" class="ed-nav-link">PORTAFOLIO</a>
+        <a href="nosotros.html" class="ed-nav-link">NOSOTROS</a>
+        <a href="contacto.html" class="ed-nav-link">CONTACTO</a>
+      </nav>
+
+      <button type="button" id="ed-menu-toggle" class="ed-menu-toggle" aria-controls="ed-mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span id="ed-menu-label" class="ed-menu-label">menú</span>
+        <span class="ed-menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- OVERLAY MENÚ MÓVIL FULL-SCREEN -->
+  <div id="ed-mobile-menu" class="ed-mobile-menu" aria-hidden="true">
+    <nav class="ed-mobile-nav" aria-label="Menú de navegación móvil">
+      <a href="index.html" class="ed-mobile-link">INICIO</a>
+      <a href="proyectos.html" class="ed-mobile-link">PORTAFOLIO</a>
+      <a href="nosotros.html" class="ed-mobile-link">NOSOTROS</a>
+      <a href="contacto.html" class="ed-mobile-link">CONTACTO</a>
+    </nav>
+  </div>
+
+  <main class="ed-main">
+
+    <!-- HERO EDITORIAL CORTO (62vh, SIN CTA) -->
+    <section class="ed-hero ed-hero--short" aria-label="Remodelación y diseño de cocinas a medida">
+      <img
+        src="assets/img/editorial/hero-04.webp"
+        alt="Cocina en galería de doble frente con carpintería de piso a cielo en roble claro lavado y cubierta en cuarzo Calacatta"
+        fetchpriority="high"
+      >
+      <div class="ed-hero-scrim ed-hero-scrim--top" aria-hidden="true"></div>
+      <div class="ed-hero-content">
+        <h1 class="ed-hero-title">REMODELACIÓN Y DISEÑO DE COCINAS A MEDIDA.</h1>
+      </div>
+    </section>
+
+    <!-- STANDFIRST EDITORIAL -->
+    <section class="ed-standfirst-band" aria-label="Introducción de metodología">
+      <p class="ed-standfirst" data-aos="fade-up">
+        Proyectamos cada cocina desde la lectura arquitectónica de tu casa y la fabricamos pieza a pieza en nuestro taller propio en Santiago, sin módulos estándar ni intermediarios.
+      </p>
+    </section>
+
+    <!-- CAPÍTULO 1: DISEÑO Y REMODELACIÓN A MEDIDA -->
+    <section class="ed-essay" aria-label="Qué entendemos por diseño y remodelación a medida">
+      <div class="ed-essay-inner" data-aos="fade-up">
+        <div class="ed-essay-dash" aria-hidden="true"></div>
+        <h2 class="ed-essay-title">Qué entendemos por diseño y remodelación a medida</h2>
+        <p class="ed-body-copy">
+          Una cocina bien resuelta comienza leyendo la arquitectura existente antes de trazar el primer módulo. Observamos cómo ingresa la luz natural a lo largo del día, de qué manera conversa el recinto con el comedor o la terraza, y cómo fluyen los desplazamientos cotidianos entre lavado, preparación y cocción.
+        </p>
+        <p class="ed-body-copy">
+          No adaptamos muebles prefabricados de retail ni disimulamos diferencias de obra con listones forzados. Cada gabinete, cajonera, despensa de piso a cielo e isla se diseña al milímetro para los muros reales de tu vivienda, aprovechando la capacidad útil con un lenguaje visual sereno.
+        </p>
+        <p class="ed-body-copy">
+          Asumimos la coordinación integral de cada remodelación: desde la reubicación de redes sanitarias, gas, electricidad e iluminación hasta el encuentro de cubiertas pétreas, la carpintería de autor y los ajustes finales en obra.
+        </p>
+      </div>
+    </section>
+
+    <!-- PLACA FOTOGRÁFICA 1 (1060px 16:10) -->
+    <section class="ed-plate-band" aria-label="Lámina fotográfica Cocina Nogal y Mármol">
+      <figure class="ed-plate" data-aos="fade-up">
+        <img
+          src="assets/img/editorial/hero-01.webp"
+          alt="Cocina abierta con isla central monolítica en piedra veteada cálida y columnas en tono nogal"
+          loading="lazy"
+        >
+        <figcaption class="ed-plate-caption">COCINA NOGAL &amp; MÁRMOL</figcaption>
+      </figure>
+    </section>
+
+    <!-- CAPÍTULO 2: METODOLOGÍA EN 4 ETAPAS -->
+    <section class="ed-essay" aria-label="Cómo trabajamos cada proyecto">
+      <div class="ed-essay-inner" data-aos="fade-up">
+        <div class="ed-essay-dash" aria-hidden="true"></div>
+        <h2 class="ed-essay-title">Cómo trabajamos cada proyecto</h2>
+        <p class="ed-body-copy">
+          <span class="ed-essay-lead">Visita técnica y levantamiento láser.</span> Acudimos a tu hogar en Santiago para tomar medidas milimétricas con láser, detectar plomos o desniveles de muro y relevar con exactitud los puntos de agua, desagüe, gas, electricidad y ductos de extracción.
+        </p>
+        <p class="ed-body-copy">
+          <span class="ed-essay-lead">Modelado y render 3D fotorrealista.</span> Traducimos el espacio real en un modelo tridimensional que reproduce las vetas de la madera, el tono de la cubierta, la altura de mesadas, los perfiles gola y la iluminación antes de cortar una sola placa.
+        </p>
+        <p class="ed-body-copy">
+          <span class="ed-essay-lead">Selección de materiales y presupuesto cerrado.</span> Revisamos juntos muestras físicas de cubiertas, tableros, enchapados y herrajes europeos. A partir de esa definición emitimos un presupuesto desglosado por partidas, sin costos ocultos y con fecha de entrega por escrito.
+        </p>
+        <p class="ed-body-copy">
+          <span class="ed-essay-lead">Fabricación en taller propio y montaje limpio.</span> Ejecutamos el corte, canteado térmico y prearmado de prueba en nuestro propio taller para acortar la permanencia en tu hogar. Nuestro equipo instala, nivela y calibra cada frente hasta la entrega final.
+        </p>
+      </div>
+    </section>
+
+    <!-- PLACA FOTOGRÁFICA 2 (1060px 16:10) -->
+    <section class="ed-plate-band" aria-label="Lámina fotográfica Cocina Grafito y Roble">
+      <figure class="ed-plate" data-aos="fade-up">
+        <img
+          src="assets/img/editorial/hero-02.webp"
+          alt="Cocina contemporánea en tono grafito mate con isla en cascada oscura retroiluminada en madera cálida"
+          loading="lazy"
+        >
+        <figcaption class="ed-plate-caption">COCINA GRAFITO &amp; ROBLE</figcaption>
+      </figure>
+    </section>
+
+    <!-- CAPÍTULO 3: ESTÁNDAR CONSTRUCTIVO Y MATERIALES NOBLES -->
+    <section class="ed-essay" aria-label="Estándar constructivo y materiales nobles">
+      <div class="ed-essay-inner" data-aos="fade-up">
+        <div class="ed-essay-dash" aria-hidden="true"></div>
+        <h2 class="ed-essay-title">Estándar constructivo y materiales nobles</h2>
+        <p class="ed-body-copy">
+          La durabilidad de una cocina depende tanto de su estructura interior como de las superficies a la vista. Construimos los módulos bajos, cuerpos estructurales y zonas bajo lavaplatos con placas hidrófugas RH de 18 mm reales y sellado de cantos térmicos, protegiendo la madera frente al vapor y la humedad diaria.
+        </p>
+        <p class="ed-body-copy">
+          Especificamos cubiertas y respaldos de alta densidad en cuarzo y piedra sinterizada de marcas certificadas como Dekton y Silestone, junto a maderas y chapas nobles seleccionadas por su resistencia térmica, nula absorción y envejecimiento honesto.
+        </p>
+        <p class="ed-body-copy">
+          Equipamos cada cajón y puerta con herrajes europeos Blum y Hettich de extracción total y cierre amortiguado, calibrados para soportar carga cotidiana con suavidad. Toda obra se entrega con garantía escrita de 5 años sobre estructura, montaje y regulación postventa.
+        </p>
+        <a href="proyectos.html" class="ed-btn ed-btn-outline">VER PORTAFOLIO</a>
+      </div>
+    </section>
+
+    <!-- MARQUEE DE MARCAS (LINEAR CONTINUO) -->
+    <section class="ed-brands" aria-label="Marcas y proveedores de herrajes y superficies">
+      <div class="ed-container">
+        <h2 class="ed-section-title" data-aos="fade-up">TRABAJAMOS CON LOS MEJORES</h2>
+      </div>
+
+      <div class="swiper ed-marquee ed-marquee-swiper" aria-hidden="true">
+        <div class="swiper-wrapper">
+          <!-- Set 1 -->
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="106" height="36" viewBox="0 0 106 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="53" y="25" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="22" font-weight="500" letter-spacing="1.5">blum</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="140" height="36" viewBox="0 0 140 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 10H16M10 10V26H16" stroke="currentColor" stroke-width="1.2"/>
+              <text x="79" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="4">HETTICH</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="142" height="36" viewBox="0 0 142 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="71" y="23" text-anchor="middle" fill="currentColor" font-family="'Inter Tight', Jost, sans-serif" font-size="15" font-weight="400" letter-spacing="6">DEKTON</text>
+              <line x1="25" y1="30" x2="117" y2="30" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="164" height="36" viewBox="0 0 164 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="82" y="24" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="19" font-weight="600" letter-spacing="4.5">SILESTONE</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="134" height="36" viewBox="0 0 134 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="11" width="14" height="14" stroke="currentColor" stroke-width="1.15"/>
+              <path d="M11 21V15L15 18.5L19 15V21" stroke="currentColor" stroke-width="1.1"/>
+              <text x="80" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="4">MASISA</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="146" height="36" viewBox="0 0 146 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="12" y1="11" x2="12" y2="25" stroke="currentColor" stroke-width="1.1"/>
+              <text x="80" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="15.5" font-weight="400" letter-spacing="4.5">DUCASSE</text>
+            </svg>
+          </div>
+
+          <!-- Set 2 (duplicado para loop continuo sin saltos) -->
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="106" height="36" viewBox="0 0 106 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="53" y="25" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="22" font-weight="500" letter-spacing="1.5">blum</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="140" height="36" viewBox="0 0 140 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 10H16M10 10V26H16" stroke="currentColor" stroke-width="1.2"/>
+              <text x="79" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="4">HETTICH</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="142" height="36" viewBox="0 0 142 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="71" y="23" text-anchor="middle" fill="currentColor" font-family="'Inter Tight', Jost, sans-serif" font-size="15" font-weight="400" letter-spacing="6">DEKTON</text>
+              <line x1="25" y1="30" x2="117" y2="30" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="164" height="36" viewBox="0 0 164 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="82" y="24" text-anchor="middle" fill="currentColor" font-family="'Cormorant Garamond', Georgia, serif" font-size="19" font-weight="600" letter-spacing="4.5">SILESTONE</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="134" height="36" viewBox="0 0 134 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="11" width="14" height="14" stroke="currentColor" stroke-width="1.15"/>
+              <path d="M11 21V15L15 18.5L19 15V21" stroke="currentColor" stroke-width="1.1"/>
+              <text x="80" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="4">MASISA</text>
+            </svg>
+          </div>
+          <div class="swiper-slide">
+            <svg class="ed-brand-svg" width="146" height="36" viewBox="0 0 146 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="12" y1="11" x2="12" y2="25" stroke="currentColor" stroke-width="1.1"/>
+              <text x="80" y="24" text-anchor="middle" fill="currentColor" font-family="Jost, Helvetica, sans-serif" font-size="15.5" font-weight="400" letter-spacing="4.5">DUCASSE</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CIERRE OSCURO — CONTACTO (#2E1A10 + TARJETA #F2EAD9) -->
+    <section id="contacto" class="ed-contact">
+      <div class="ed-container">
+        <div class="ed-contact-grid">
+          <div class="ed-contact-lead" data-aos="fade-up">
+            <span class="ed-contact-rule" aria-hidden="true"></span>
+            <h2 class="ed-contact-title">TENGAMOS UNA CONVERSACIÓN</h2>
+          </div>
+
+          <div class="cc-card" data-aos="fade-up">
+            <form id="ed-contact-form" novalidate>
+              <div class="cc-group" data-group="servicio" role="radiogroup" aria-labelledby="cc-label-servicio">
+                <span id="cc-label-servicio" class="cc-label">QUÉ TIENES EN MENTE? *</span>
+                <div class="cc-chips">
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Remodelación integral de cocina">
+                    <span>Remodelación integral de cocina</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Mobiliario de cocina a medida">
+                    <span>Mobiliario de cocina a medida</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="servicio" value="Closet o mueble especial">
+                    <span>Closet o mueble especial</span>
+                  </label>
+                </div>
+                <span class="cc-error" role="alert">Selecciona una opción para tu proyecto.</span>
+              </div>
+
+              <div class="cc-group" data-group="tamano" role="radiogroup" aria-labelledby="cc-label-tamano">
+                <span id="cc-label-tamano" class="cc-label">QUÉ TAMAÑO APROXIMADO TIENE TU ESPACIO? *</span>
+                <div class="cc-chips cc-chips--two">
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="Menos de 10 m²">
+                    <span>Menos de 10 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="10 a 18 m²">
+                    <span>10 a 18 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="18 a 30 m²">
+                    <span>18 a 30 m²</span>
+                  </label>
+                  <label class="cc-chip">
+                    <input type="radio" name="tamano" value="Más de 30 m²">
+                    <span>Más de 30 m²</span>
+                  </label>
+                </div>
+                <span class="cc-error" role="alert">Indica una superficie aproximada para orientar tu proyecto.</span>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-nombre" class="cc-label">NOMBRE Y APELLIDO *</label>
+                <input type="text" id="cc-nombre" name="nombre" class="cc-input" placeholder="Ej. Camila Rojas" autocomplete="name" required>
+                <span class="cc-error" role="alert">Ingresa tu nombre y apellido.</span>
+              </div>
+
+              <div class="cc-row-2">
+                <div class="cc-group">
+                  <label for="cc-email" class="cc-label">CORREO ELECTRÓNICO *</label>
+                  <input type="email" id="cc-email" name="email" class="cc-input" placeholder="tu@correo.cl" autocomplete="email" required>
+                  <span class="cc-error" role="alert">Ingresa un correo electrónico válido.</span>
+                </div>
+
+                <div class="cc-group">
+                  <label for="cc-telefono" class="cc-label">TELÉFONO *</label>
+                  <input type="tel" id="cc-telefono" name="telefono" class="cc-input" value="+569 " placeholder="+569 8765 4321" autocomplete="tel" required>
+                  <span class="cc-error" role="alert">Ingresa un teléfono válido de 8 dígitos tras +569.</span>
+                </div>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-comuna" class="cc-label">COMUNA / REGIÓN *</label>
+                <select id="cc-comuna" name="comuna" class="cc-select" required>
+                  <option value="" disabled selected>Selecciona tu comuna o región</option>
+                </select>
+                <span class="cc-error" role="alert">Selecciona tu comuna o región.</span>
+              </div>
+
+              <div class="cc-group">
+                <label for="cc-mensaje" class="cc-label">MENSAJE *</label>
+                <textarea id="cc-mensaje" name="mensaje" class="cc-textarea" placeholder="Cuéntanos sobre tu espacio, estilo deseado o plazos estimados..." required></textarea>
+                <span class="cc-error" role="alert">Cuéntanos brevemente sobre tu proyecto (mínimo 5 caracteres).</span>
+              </div>
+
+              <div class="cc-submit-wrap">
+                <button type="submit" class="cc-submit">CONVERSEMOS</button>
+              </div>
+
+              <p class="cc-note">Respondemos personalmente dentro de las próximas 48 horas hábiles.</p>
+              <p class="cc-privacy">Tu información se utiliza únicamente para preparar tu asesoría y cotización a medida.</p>
+
+              <div id="cc-feedback" class="cc-feedback" role="status" aria-live="polite">
+                <p class="cc-feedback-title">Resumen listo para enviar por WhatsApp</p>
+                <p class="cc-feedback-text">Preparamos el detalle de tu proyecto. Si la ventana no se abrió automáticamente, continúa desde este enlace:</p>
+                <a id="cc-feedback-link" href="#" class="ed-btn ed-btn-outline" target="_blank" rel="noopener noreferrer">ABRIR EN WHATSAPP</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER OSCURO (#2E1A10 + HAIRLINES) -->
+  <footer class="ed-footer">
+    <div class="ed-footer-band">
+      <div>
+        <span class="ed-footer-label">UBICACIÓN</span>
+        <p class="ed-footer-value">Santiago, Chile</p>
+      </div>
+      <div>
+        <span class="ed-footer-label">TELÉFONO</span>
+        <a id="footer-phone" href="#" class="ed-footer-value" target="_blank" rel="noopener noreferrer">+56 9 8765 4321</a>
+      </div>
+      <div>
+        <span class="ed-footer-label">EMAIL</span>
+        <a id="footer-email" href="#" class="ed-footer-value">contacto@innovohogar.cl</a>
+      </div>
+      <div>
+        <span class="ed-footer-label">INSTAGRAM</span>
+        <a id="footer-instagram" href="#" class="ed-footer-value" target="_blank" rel="noopener noreferrer">@innovohogar.cl</a>
+      </div>
+    </div>
+
+    <div class="ed-footer-bottom">
+      <svg class="ed-footer-brand-mark" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+        <path d="M22 11.6L32.5 4L60 24L57.5 27.4L32.5 9.2L24.5 15Z" fill="var(--ih-accent, #D4B483)"/>
+        <g fill="var(--ih-accent, #D4B483)">
+          <rect x="34.9" y="21" width="3.1" height="3.1"/>
+          <rect x="39.4" y="21" width="3.1" height="3.1"/>
+          <rect x="34.9" y="25.5" width="3.1" height="3.1"/>
+          <rect x="39.4" y="25.5" width="3.1" height="3.1"/>
+          <path d="M23.8 23.5H33.4V25.6H31.2V34.4H46.2V25.6H44V23.5H53.6V25.6H51.4V48H53.6V50.2H44V48H46.2V38.4H31.2V48H33.4V50.2H23.8V48H26V25.6H23.8Z"/>
+        </g>
+        <path d="M5.6 23.6L18.2 14.4V48H20.5V50.2H9.5V48H12.2V23.3L7.8 26.5Z" fill="currentColor"/>
+      </svg>
+      <nav class="ed-footer-nav" aria-label="Navegación pie de página">
+        <a href="proyectos.html">PORTAFOLIO</a>
+        <a href="servicios.html">SERVICIOS</a>
+        <a href="nosotros.html">NOSOTROS</a>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+      <p class="ed-footer-copy">&copy; <span id="footer-year">2026</span> INNOVO HOGAR. TODOS LOS DERECHOS RESERVADOS.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/editorial-home.js"></script>
+</body>
+</html>
