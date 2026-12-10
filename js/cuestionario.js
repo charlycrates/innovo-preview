@@ -8,7 +8,7 @@
  */
 (function () {
   const BRIEF_CONFIG = {
-    SHEETS_WEBAPP_URL: "",
+    SHEETS_WEBAPP_URL: "https://script.google.com/macros/s/AKfycbxo2qUgUI_rR2t_DRV_AFvNR4SPAYMY7EgoRmc2YXkpCa69Z7lmMH_izHUPOZLEzxag/exec",
     API_KEY: "innovo-brief-2026",
     STORAGE_KEY: "innovoBriefDraftV1"
   };
@@ -304,10 +304,20 @@
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       if (data && data.ok && data.answers) {
-        applyAnswersToForm(form, data.answers);
-        updateProgressUI(form);
-        saveLocalDraft(collectPayload(form, data.status || "in_progress"));
-        setSyncStatus("Sincronizado con Google Sheets", "is-synced");
+        const hasRemoteAnswers = Object.values(data.answers).some(
+          (val) => typeof val === "string" && val.trim().length > 0
+        );
+
+        if (hasRemoteAnswers) {
+          applyAnswersToForm(form, data.answers);
+          updateProgressUI(form);
+          saveLocalDraft(collectPayload(form, data.status || "in_progress"));
+          setSyncStatus("Sincronizado con Google Sheets", "is-synced");
+        } else if (computeProgress(collectAnswers(form)).answered > 1) {
+          await postToSheets(collectPayload(form, currentStatus));
+        } else {
+          setSyncStatus("Conectado a Google Sheets", "is-synced");
+        }
       } else {
         setSyncStatus("Conectado a Google Sheets", "is-synced");
       }
