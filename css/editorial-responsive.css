@@ -66,9 +66,14 @@
 
   .ed-split,
   .ed-studio-grid,
-  .ed-contact-grid {
+  .ed-contact-grid,
+  .ed-trust-grid {
     grid-template-columns: 1fr;
     gap: 44px;
+  }
+
+  .ed-trust-grid {
+    gap: 36px;
   }
 
   .ed-ba-column,

@@ -1013,6 +1013,53 @@ body.menu-open .ed-menu-bars span:last-child {
 }
 
 /* ==========================================================================
+   8B. RESPALDO EN CADA PROYECTO (3 PILARES EDITORIALES)
+   ========================================================================== */
+
+.ed-trust-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.ed-trust-inner .ed-section-title {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.ed-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.ed-trust-item {
+  border-top: 1px solid var(--line);
+  padding-top: 28px;
+}
+
+.ed-trust-num {
+  display: block;
+  font-family: var(--font-micro);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  margin-bottom: 14px;
+}
+
+.ed-trust-title {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--ink-primary);
+  margin-bottom: 14px;
+}
+
+/* ==========================================================================
    9. INSTAGRAM (GRILLA 3x2 CUADRADA 1:1)
    ========================================================================== */
 

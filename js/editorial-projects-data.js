@@ -6,104 +6,104 @@
 window.INNOVO_PROJECTS = [
   {
     id: "nogal-marmol",
-    title: "Cocina Nogal & Mármol",
-    shortTitle: "Nogal & Mármol",
+    title: "Cocina Nogal & Piedra Sinterizada",
+    shortTitle: "Nogal & Sinterizado",
     category: "madera",
     categoryLabel: "Madera & Calidez",
-    location: "Santiago, Chile",
-    style: "Contemporáneo en nogal americano y piedra veteada",
-    dimensions: "Cocina integrada con isla central y vitrinas",
-    timeframe: "Fabricación a medida en taller propio",
-    caption: "Isla monolítica en piedra clara de veta cálida, columnas en nogal y vitrinas negras con luz LED.",
-    subtitle: "Nogal americano, piedra veteada y vitrinas iluminadas — Santiago, Chile",
-    heading: "Proporción continua en nogal cálido e isla monolítica",
+    location: "Vitacura, Santiago",
+    style: "Contemporáneo en madera enchapada nogal y piedra sinterizada",
+    dimensions: "Cocina integrada con isla central y vitrinas LED",
+    timeframe: "2 meses (fabricación e instalación integral)",
+    caption: "Isla monolítica en piedra sinterizada veteada, columnas en aglomerado enchapado nogal y vitrinas negras LED.",
+    subtitle: "Aglomerado enchapado en madera, piedra sinterizada y vitrinas iluminadas — Vitacura, Santiago",
+    heading: "Proporción continua en nogal enchapado e isla monolítica",
     narrative: [
-      "Proyectamos esta cocina abierta combinando muros altos enchapados en madera de tono nogal de veta vertical continua con una isla central revestida en piedra veteada de cascada completa.",
-      "La torre de hornos empotrados, la zona de cocción sobre isla y las vitrinas verticales en perfil negro con iluminación LED cálida organizan la vida diaria con calidez arquitectónica y almacenamiento oculto de piso a cielo."
+      "Proyectamos esta cocina abierta en Vitacura combinando muros altos en aglomerado enchapado en madera tono nogal de veta continua con una isla central revestida en piedra sinterizada clara.",
+      "La torre de hornos empotrados, la zona de cocción sobre isla y las vitrinas verticales en perfil negro con iluminación LED cálida ordenan el uso diario con almacenamiento oculto de piso a cielo y herrajes de cierre suave."
     ],
     materials: [
-      "Cubierta e isla cascada en piedra veteada cálida",
-      "Frentes altos en tono nogal veta vertical",
+      "Cubierta e isla cascada en piedra sinterizada veteada",
+      "Aglomerado enchapado en madera tono nogal veta continua",
       "Módulos bajos blanco mate con perfil gola oscuro",
-      "Vitrinas en aluminio negro y vidrio templado con LED 3000K"
+      "Vitrinas aluminio negro LED y herrajes Blum / Hettich"
     ],
     coverImage: "assets/img/editorial/proj-chicureo.webp",
     heroImage: "assets/img/editorial/hero-01.webp",
-    heroAlt: "Cocina abierta a medida con isla central en piedra veteada clara, columnas en nogal y campana isla",
+    heroAlt: "Cocina abierta a medida en Vitacura con isla central en piedra sinterizada veteada y columnas en madera enchapada",
     gallery: [
       "assets/img/editorial/hero-01.webp",
       "assets/img/editorial/proj-chicureo.webp",
       "assets/img/editorial/ig-detail-01.webp"
     ],
     galleryCaptions: [
-      "Perspectiva completa de la isla central monolítica junto al muro de columnas en nogal",
-      "Comedor integrado y mesa en madera maciza alineada con la zona de lavado",
-      "Detalle de vitrina alta con perfil aluminio negro, repisas de vidrio e iluminación LED vertical"
+      "Perspectiva completa de la isla central monolítica junto al muro de columnas en aglomerado enchapado",
+      "Comedor integrado y mesa en madera alineada con la zona de lavado",
+      "Detalle de vitrina alta en aluminio negro con repisas de vidrio e iluminación LED vertical"
     ]
   },
   {
     id: "grafito-roble",
-    title: "Cocina Grafito & Roble",
-    shortTitle: "Grafito & Roble",
+    title: "Cocina Grafito & Madera Enchapada",
+    shortTitle: "Grafito & Madera",
     category: "minimalista",
     categoryLabel: "Minimalista",
-    location: "Santiago, Chile",
-    style: "Minimalista en grafito mate, madera e isla retroiluminada",
-    dimensions: "Cocina con península de cascada oscura y mesón LED",
-    timeframe: "Fabricación a medida en taller propio",
-    caption: "Isla en cascada oscura con respaldo en madera retroiluminada y muebles altos continuos.",
-    subtitle: "Grafito mate, madera natural e iluminación indirecta — Santiago, Chile",
-    heading: "Contraste arquitectónico con luz cálida perimetral",
+    location: "Las Condes, Santiago",
+    style: "Minimalista en grafito mate, aglomerado enchapado y cuarzo",
+    dimensions: "Cocina con península en cascada y mesón retroiluminado",
+    timeframe: "25 a 35 días hábiles",
+    caption: "Isla en piedra de cuarzo con respaldo en madera enchapada retroiluminada y muebles altos continuos.",
+    subtitle: "Piedra de cuarzo, aglomerado enchapado e iluminación indirecta — Las Condes, Santiago",
+    heading: "Contraste arquitectónico en cuarzo y madera con luz cálida",
     narrative: [
-      "En esta obra equilibramos la sobriedad del tono grafito mate con un frente continuo en madera cálida suspendido sobre un respaldo oscuro de una sola pieza.",
-      "La isla en cascada oscura incorpora un nicho posterior en madera con tirador de luz LED continua, convirtiendo la cara hacia el área social en una pieza de mobiliario limpia y luminosa."
+      "En esta vivienda de Las Condes equilibramos la sobriedad del grafito mate con un frente continuo en aglomerado enchapado en madera de veta cálida sobre cubierta de piedra de cuarzo.",
+      "La isla incorpora un nicho posterior en madera con tirador de iluminación LED continua, transformando la vista hacia el estar en una pieza de mobiliario limpia, resistente y funcional."
     ],
     materials: [
-      "Cubierta e isla cascada en piedra oscura mate",
-      "Respaldo retroiluminado bajo mueble aéreo en madera",
-      "Tablero hidrófugo RH 18 mm en grafito sin tiradores",
+      "Cubierta e isla cascada en piedra de cuarzo oscura",
+      "Frentes superiores en aglomerado enchapado en madera",
+      "Tablero 18 mm grafito mate con herrajes europeos",
       "Torre de hornos empotrados e iluminación LED lineal"
     ],
     coverImage: "assets/img/editorial/proj-apoquindo.webp",
     heroImage: "assets/img/editorial/hero-02.webp",
-    heroAlt: "Cocina moderna en grafito mate con isla en cascada oscura retroiluminada en madera cálida",
+    heroAlt: "Cocina a medida en Las Condes con piedra de cuarzo, grafito mate y aglomerado enchapado retroiluminado",
     gallery: [
       "assets/img/editorial/hero-02.webp",
       "assets/img/editorial/proj-apoquindo.webp",
       "assets/img/editorial/ig-detail-03.webp"
     ],
     galleryCaptions: [
-      "Isla en piedra oscura con panel posterior de madera iluminado con tira LED cálida",
-      "Vista diagonal del mesón de trabajo, línea de cocción y muebles aéreos de veta vertical",
-      "Herrajes interiores y sistema esquinero extraíble para máximo aprovechamiento bajo cubierta"
+      "Isla en piedra de cuarzo con panel posterior de madera iluminado con tira LED cálida",
+      "Vista diagonal del mesón de trabajo, línea de cocción y muebles aéreos continuos",
+      "Herrajes interiores y sistema esquinero extraíble para aprovechamiento bajo cubierta"
     ]
   },
   {
     id: "roble-cuarzo",
-    title: "Cocina Roble & Cuarzo",
+    title: "Cocina Roble & Cuarzo Blanco",
     shortTitle: "Roble & Cuarzo",
     category: "madera",
     categoryLabel: "Madera & Calidez",
-    location: "Santiago, Chile",
-    style: "Roble natural en U con península blanca e iluminación indirecta",
-    dimensions: "Cocina familiar con península doble y despensa lateral",
-    timeframe: "Fabricación a medida en taller propio",
-    caption: "Mobiliario en roble natural combinado con cubiertas en cuarzo blanco e iluminación bajo mueble.",
-    subtitle: "Roble natural, cuarzo blanco e iluminación cálida — Santiago, Chile",
+    location: "Peñalolén, Santiago",
+    style: "Melamina tono madera en 18 mm con cubiertas en cuarzo blanco",
+    dimensions: "Cocina familiar en U con península doble y despensa",
+    timeframe: "25 a 35 días hábiles",
+    caption: "Mobiliario en melamina tono madera de 18 mm combinado con cubiertas en cuarzo blanco e iluminación LED.",
+    subtitle: "Melamina tono madera 18 mm, cuarzo blanco y luz cálida — Peñalolén, Santiago",
     heading: "Continuidad cálida entre isla central y zona de preparación",
     narrative: [
-      "Diseñada para un espacio familiar amplio, esta cocina articula columnas de almacenamiento lateral con una doble zona de mesadas blancas de fácil limpieza.",
-      "El respaldo continuo en madera con iluminación LED indirecta aporta calidez sobre el mesón de apoyo, mientras los módulos en U optimizan la ergonomía entre lavado, cocción y refrigeración."
+      "Diseñada para una familia en Peñalolén, esta cocina articula columnas de almacenamiento lateral con cubiertas en cuarzo blanco de alta resistencia y fácil limpieza diaria.",
+      "Los módulos bajos y aéreos en melamina tono madera de 18 mm con iluminación indirecta aportan calidez sobre el mesón de apoyo, optimizando la circulación entre lavado, cocción y refrigeración."
     ],
     materials: [
-      "Cubierta en cuarzo blanco grano fino",
-      "Tablero roble natural 18 mm veta horizontal",
+      "Cubierta en cuarzo blanco",
+      "Melamina tono madera 18 mm (Arauco Vesto / Masisa)",
       "Módulos altos lino mate con nicho abierto iluminado",
-      "Campana isla de acero inoxidable e iluminación puntual"
+      "Correderas telescópicas y bisagras de cierre suave"
     ],
     coverImage: "assets/img/editorial/proj-manquehue.webp",
     heroImage: "assets/img/editorial/hero-03.webp",
-    heroAlt: "Cocina amplia en roble natural con cubiertas de cuarzo blanco, doble isla y respaldo iluminado",
+    heroAlt: "Cocina familiar en Peñalolén fabricada en melamina tono madera 18 mm y cubiertas de cuarzo blanco",
     gallery: [
       "assets/img/editorial/hero-03.webp",
       "assets/img/editorial/proj-manquehue.webp",
@@ -112,72 +112,68 @@ window.INNOVO_PROJECTS = [
     galleryCaptions: [
       "Vista general hacia la isla con encimera a gas, lavado integrado y campana central",
       "Península en U con frentes sin tiradores, vitrinas oscuras y columnas de almacenamiento",
-      "Solución de esquina con bandejas giratorias de extracción suave y bisagras europeas"
+      "Solución de esquina con bandejas giratorias de extracción suave y herrajes certificados"
     ]
   },
   {
     id: "nordica-hormigon",
-    title: "Cocina Nórdica & Hormigón",
-    shortTitle: "Nórdica & Hormigón",
+    title: "Cocina Enchapado Natural & Cuarzo",
+    shortTitle: "Enchapado & Cuarzo",
     category: "minimalista",
     categoryLabel: "Minimalista",
-    location: "Santiago, Chile",
-    style: "Galería luminosa en roble nórdico claro y cuarzo veteado",
-    dimensions: "Cocina pasillo de doble frente optimizada al milímetro",
-    timeframe: "Fabricación a medida en taller propio",
-    caption: "Doble frente en roble claro lavado y cuarzo Calacatta continuo de cubierta a respaldo.",
-    subtitle: "Roble lavado claro, cuarzo Calacatta y riel de acento — Santiago, Chile",
-    heading: "Líneas continuas para duplicar capacidad en planta lineal",
+    location: "Vitacura, Santiago",
+    style: "Aglomerado enchapado barnizado natural y cuarzo blanco absoluto",
+    dimensions: "Cocina amplia de piso a cielo con isla en hormigón y estación café",
+    timeframe: "25 a 35 días hábiles",
+    caption: "Aglomerado enchapado barnizado natural, cielo de madera y cubierta en cuarzo blanco absoluto de 18 mm.",
+    subtitle: "Cuarzo blanco absoluto 18 mm y aglomerado enchapado barnizado natural — Vitacura, Santiago",
+    heading: "Calidez natural en madera barnizada y cuarzo blanco absoluto",
     narrative: [
-      "En cocinas de formato pasillo la precisión de cada milímetro define la sensación de amplitud. Revestimos ambos frentes hasta el cielo raso con veta lavada en roble claro y perfil tirador integrado.",
-      "Extender el mismo cuarzo Calacatta de la cubierta hacia todo el respaldo ilumina la mesada gracias a la tira LED continua oculta bajo los gabinetes superiores."
+      "Fabricamos esta cocina a medida en Vitacura utilizando aglomerado enchapado en madera barnizada natural para lograr un acabado mate uniforme, cálido y protegido frente al uso cotidiano.",
+      "La cubierta en cuarzo blanco absoluto de 18 mm se combina con cajones de gran fondo equipados con cubiertero organizador, estación oculta de desayuno y cielo revestido en madera."
     ],
     materials: [
-      "Cuarzo blanco veteado continuo en cubierta y muro",
-      "Enchapado tono roble nórdico lavado sin tiradores",
-      "Cajonera de gran fondo con cierre amortiguado",
-      "Iluminación lineal bajo mueble y riel orientable"
+      "Cubierta en cuarzo blanco absoluto de 18 mm",
+      "Aglomerado enchapado barnizado natural",
+      "Cajones de extracción total con cierre suave Blum",
+      "Estación integrada de desayuno y cielo en madera"
     ],
     coverImage: "assets/img/editorial/proj-ladehesa.webp",
-    heroImage: "assets/img/editorial/hero-04.webp",
-    heroAlt: "Cocina en galería con mobiliario de piso a cielo en tono roble claro lavado y cubierta Calacatta",
+    heroImage: "assets/img/editorial/proj-ladehesa.webp",
+    heroAlt: "Cocina en Vitacura en aglomerado enchapado barnizado natural, cubierta de cuarzo blanco absoluto y cielo en madera",
     gallery: [
-      "assets/img/editorial/hero-04.webp",
-      "assets/img/editorial/proj-ladehesa.webp",
-      "assets/img/editorial/ig-detail-02.webp"
+      "assets/img/editorial/proj-ladehesa.webp"
     ],
     galleryCaptions: [
-      "Doble frente de carpintería en roble nórdico claro con respaldo continuo en cuarzo",
-      "Combinación de cielo raso en madera, piso de hormigón afinado y módulo para desayuno oculto",
-      "Vitrinas superiores con perfilería negra e iluminación interior cálida sobre cajones lisos"
+      "Carpintería en aglomerado enchapado barnizado natural, cubierta de cuarzo blanco absoluto, estación de café y cajón organizador"
     ]
   },
   {
     id: "quincho-exterior",
-    title: "Quincho Arquitectónico",
-    shortTitle: "Quincho Exterior",
+    title: "Quincho Integral & Parrilla",
+    shortTitle: "Quincho Integral",
     category: "espacios",
     categoryLabel: "Quinchos & Espacios",
-    location: "Santiago, Chile",
-    style: "Muro acanalado negro, cielo en madera y muebles en roble",
-    dimensions: "Quincho cubierto con parrilla en obra, lavaplatos y barra",
-    timeframe: "Fabricación a medida en taller propio",
-    caption: "Quincho exterior cubierto en muro acanalado negro, cielo de madera natural e iluminación perimetral.",
-    subtitle: "Carpintería exterior, cielo de madera e iluminación LED — Santiago, Chile",
-    heading: "Arquitectura exterior pensada para compartir todo el año",
+    location: "Peñalolén, Santiago",
+    style: "Remodelación completa: estructura, piso, cielo, muebles, luz y parrilla",
+    dimensions: "Quincho cubierto llave en mano con parrilla, barra y zona de bar",
+    timeframe: "Remodelación integral a medida",
+    caption: "Remodelación completa en Peñalolén: estructura, piso, cielo en madera, muebles, iluminación LED y parrilla.",
+    subtitle: "Estructura, piso, cielo en madera, muebles a medida, iluminación y parrilla — Peñalolén, Santiago",
+    heading: "Remodelación completa pensada para compartir todo el año",
     narrative: [
-      "Ejecutamos este quincho integral articulando un muro posterior acanalado en tono grafito profundo con un cielo raso en madera machihembrada y focos empotrados cálidos.",
-      "Los muebles bajos en tono roble claro integran zona de lavado, frío bajo mesada y guardado bajo parrilla, coronados por una cubierta blanca continua con tira LED perimetral."
+      "Ejecutamos este proyecto como remodelación integral llave en mano en Peñalolén: intervenimos estructura, piso, cielo raso en madera, revestimiento acanalado oscuro, iluminación completa y parrilla en obra.",
+      "Los muebles bajos en tono roble claro integran zona de lavado, frío bajo cubierta y almacenamiento bajo parrilla, coronados por una cubierta blanca continua con tira LED perimetral."
     ],
     materials: [
-      "Revestimiento exterior acanalado grafito mate",
-      "Frentes resistentes a humedad en tono roble claro",
-      "Cielo natural de madera con luminarias empotradas",
-      "Cubierta continua clara con LED cálido perimetral"
+      "Remodelación integral: estructura, piso y cielo en madera",
+      "Muro acanalado oscuro e iluminación LED empotrada",
+      "Muebles resistentes en melamina tono roble y campana a medida",
+      "Parrilla en obra, zona de lavado y barra de apoyo"
     ],
     coverImage: "assets/img/editorial/proj-penalolen.webp",
     heroImage: "assets/img/editorial/break-fullbleed.webp",
-    heroAlt: "Quincho arquitectónico cubierto con muro negro acanalado, cielo en madera e iluminación cálida",
+    heroAlt: "Quincho integral en Peñalolén con remodelación completa de estructura, piso, cielo en madera, muebles y parrilla",
     video: {
       src: "assets/video/quincho-reel.mp4",
       poster: "assets/img/editorial/quincho-video-poster.webp",
@@ -188,36 +184,36 @@ window.INNOVO_PROJECTS = [
       "assets/img/editorial/proj-penalolen.webp"
     ],
     galleryCaptions: [
-      "Vista amplia del quincho cubierto con parrilla central, vitrina iluminada y zona de bar",
-      "Detalle constructivo de campana metálica, muebles bajo mesada en roble y lavaplatos negro"
+      "Vista general del quincho cubierto con parrilla central, cielo en madera, piso nuevo y zona de bar",
+      "Detalle constructivo de campana metálica, muebles bajo cubierta en roble y lavaplatos negro"
     ]
   },
   {
     id: "vanitorio-closet",
-    title: "Baño, Vestidor & Bar",
-    shortTitle: "Baño & Vestidor",
+    title: "Vanitorios, Closets & Espacios",
+    shortTitle: "Vanitorios & Closets",
     category: "espacios",
     categoryLabel: "Quinchos & Espacios",
-    location: "Santiago, Chile",
-    style: "Carpintería arquitectónica para baños, closets y bares",
-    dimensions: "Soluciones a medida fuera de la cocina",
-    timeframe: "Fabricación a medida en taller propio",
-    caption: "Vanitorio suspendido con revestimiento acanalado, walk-in closet en roble y mueble bar.",
-    subtitle: "Vanitorios, walk-in closets y bares a medida — Santiago, Chile",
-    heading: "La misma precisión de taller aplicada a cada recinto de la casa",
+    location: "Peñalolén, Santiago",
+    style: "Piedra sinterizada mate, melamina 18 mm espiga, closets y muebles bar",
+    dimensions: "Vanitorios, walk-in closets, vitrinas LED y muebles bar a medida",
+    timeframe: "25 a 35 días hábiles",
+    caption: "Vanitorio con cubierta sinterizada mate y melamina 18 mm color espiga, junto a walk-in closet y mueble bar.",
+    subtitle: "Cubierta sinterizada mate, melamina 18 mm color espiga, closets y bar — Peñalolén, Santiago",
+    heading: "La misma precisión de taller para baños, closets y zonas de bar",
     narrative: [
-      "Además de cocinas completas, diseñamos y fabricamos en nuestro taller propio vanitorios suspendidos hidrófugos, walk-in closets aprovechados de piso a cielo y muebles bar estructurales.",
-      "Cada recinto mantiene la coherencia material del hogar: tableros 18 mm certificados, revestimientos en listonería de madera, correderas telescópicas y detalles metálicos en negro mate."
+      "Además de cocinas y remodelaciones completas, diseñamos y fabricamos en nuestro taller propio en Peñalolén vanitorios suspendidos con piedra sinterizada mate, melamina en 18 mm color espiga, walk-in closets y muebles bar a medida.",
+      "Cada recinto conserva el mismo estándar constructivo y atención al detalle: tableros 18 mm de Arauco / Masisa, herrajes Blum, Hettich o Ducasse de movimiento suave e iluminación LED integrada."
     ],
     materials: [
-      "Vanitorio suspendido en placa RH con cubierta blanca",
-      "Muro decorativo en listonería de madera cálida",
+      "Cubierta en piedra sinterizada mate de alta resistencia",
+      "Melamina 18 mm color espiga e interior hidrófugo",
       "Walk-in closet en roble natural con cajones telescópicos",
-      "Mueble bar modular combinando grafito mate y madera"
+      "Vitrinas LED en aluminio negro y mueble bar modular"
     ],
     coverImage: "assets/img/editorial/proj-nunoa.webp",
     heroImage: "assets/img/editorial/proj-vitrinas-hero.webp",
-    heroAlt: "Vitrinas iluminadas a medida y carpintería de autor en madera y perfil negro mate",
+    heroAlt: "Carpintería a medida en Peñalolén con vanitorios en sinterizado mate, melamina espiga, closets y vitrinas LED",
     gallery: [
       "assets/img/editorial/proj-vitrinas-hero.webp",
       "assets/img/editorial/proj-nunoa.webp",
@@ -225,10 +221,10 @@ window.INNOVO_PROJECTS = [
       "assets/img/editorial/proj-bar.webp"
     ],
     galleryCaptions: [
-      "Vitrinas a medida en marco aluminio negro con iluminación interior sobre muebles bajos lisos",
-      "Vanitorio suspendido tono topo mate junto a muro acanalado vertical y espejo LED",
+      "Vitrinas a medida en marco aluminio negro con iluminación LED interior sobre muebles bajos lisos",
+      "Vanitorio suspendido con cubierta sinterizada mate y melamina 18 mm color espiga junto a espejo LED",
       "Walk-in closet diseñado a medida con repisas graduadas, barras cromadas y cajones profundos",
-      "Estantería bar modular de tres cuerpos combinando estructura negra mate y fondos de roble"
+      "Estantería bar modular combinando estructura negra mate y fondos en madera cálida"
     ]
   }
 ];

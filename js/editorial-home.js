@@ -383,7 +383,7 @@ function initConfigBindings() {
   if (phoneEl) {
     phoneEl.textContent = cfg.phone;
     phoneEl.href = cfg.generateWhatsAppUrl(
-      "Hola Innovo Hogar, estoy visitando su sitio web y me gustaría conversar sobre un proyecto."
+      "Hola Innovo Hogar, estoy visitando su sitio web y me gustaría consultar por un proyecto a medida."
     );
   }
 
@@ -411,15 +411,12 @@ function initConfigBindings() {
   if (comunaSelect && Array.isArray(cfg.coverage)) {
     const extraComunas = [
       "Huechuraba",
-      "La Florida",
       "Maipú",
       "Puente Alto",
-      "San Bernardo",
       "Macul",
       "San Miguel",
-      "Región de Valparaíso",
-      "Región de O'Higgins",
-      "Otra región"
+      "San Bernardo",
+      "Otra región (a convenir)"
     ];
     const allComunas = [...cfg.coverage];
     extraComunas.forEach((c) => {
@@ -501,7 +498,7 @@ function initContactForm() {
 
     const summary =
       `Hola Innovo Hogar, quiero conversar sobre un proyecto:\n\n` +
-      `• Qué tengo en mente: ${servicio.value}\n` +
+      `• Tipo de proyecto: ${servicio.value}\n` +
       `• Tamaño aproximado: ${tamano.value}\n` +
       `• Nombre: ${nombre.value.trim()}\n` +
       `• Correo: ${email.value.trim()}\n` +
@@ -512,7 +509,7 @@ function initContactForm() {
     const waUrl =
       window.INNOVO_CONFIG && typeof window.INNOVO_CONFIG.generateWhatsAppUrl === "function"
         ? window.INNOVO_CONFIG.generateWhatsAppUrl(summary)
-        : `https://wa.me/56987654321?text=${encodeURIComponent(summary)}`;
+        : `https://wa.me/56963030667?text=${encodeURIComponent(summary)}`;
 
     if (feedbackLink) feedbackLink.href = waUrl;
     if (feedback) feedback.classList.add("is-visible");

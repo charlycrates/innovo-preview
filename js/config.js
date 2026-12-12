@@ -1,32 +1,35 @@
 /**
  * Configuración Comercial y Técnica de Innovo Hogar
- * Modifica estos valores para actualizar teléfonos, enlaces y datos de la marca en todo el sitio web.
+ * Fuente de verdad de teléfonos, enlaces, cobertura y condiciones reales de la marca.
  */
 window.INNOVO_CONFIG = {
   brandName: "Innovo Hogar",
   tagline: "Tu espacio, nuestra experiencia",
-  subTagline: "Diseño, arquitectura y fabricación de cocinas a medida en Santiago",
-  phone: "+56 9 8765 4321",
-  phoneRaw: "56987654321",
-  email: "contacto@innovohogar.cl",
+  subTagline: "Estudio de diseño y fabricación a medida en Gran Santiago y Región de Valparaíso",
+  phone: "+56 9 6303 0667",
+  phoneRaw: "56963030667",
+  email: "contactoinnovohogar@gmail.com",
   instagram: "https://www.instagram.com/innovohogar.cl/",
   instagramHandle: "@innovohogar.cl",
-  location: "Santiago, Región Metropolitana, Chile",
-  workshopLocation: "Taller de Fabricación Propio, Santiago Oriente, RM",
+  location: "Gran Santiago y Región de Valparaíso, Chile",
+  workshopLocation: "Taller Propio en Peñalolén, Santiago, RM",
   coverage: [
     "Las Condes",
     "Vitacura",
     "Lo Barnechea",
-    "Chicureo",
+    "Chicureo / Colina",
     "La Reina",
     "Ñuñoa",
-    "Peñalolén",
-    "Colina",
     "Providencia",
-    "Santiago Centro"
+    "Peñalolén",
+    "La Florida",
+    "Santiago Centro",
+    "Otra comuna del Gran Santiago",
+    "Región de Valparaíso"
   ],
   hours: "Lunes a Viernes: 09:00 - 19:00 | Sábado: 10:00 - 14:00",
-  warrantyYears: 5,
+  warrantyYears: 1,
+  leadTime: "25 a 35 días hábiles",
   /**
    * Genera el enlace de WhatsApp con un mensaje pre-estructurado
    * @param {string} customMessage - Mensaje personalizado opcional
@@ -34,7 +37,7 @@ window.INNOVO_CONFIG = {
    */
   generateWhatsAppUrl: function(customMessage) {
     const text = encodeURIComponent(
-      customMessage || "Hola Innovo Hogar, estuve viendo su sitio web y me gustaría cotizar un proyecto de cocina a medida."
+      customMessage || "Hola Innovo Hogar, estuve visitando su sitio web y me gustaría cotizar un proyecto a medida."
     );
     return `https://wa.me/${this.phoneRaw}?text=${text}`;
   }
