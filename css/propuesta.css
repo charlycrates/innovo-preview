@@ -144,6 +144,9 @@
   font-size: 24px;
   font-weight: 500;
   color: var(--ink-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-align: right;
 }
 
 /* Tarjeta oscura de resumen e inversion */
@@ -180,6 +183,13 @@
   gap: 16px;
   font-size: 17px;
   color: var(--ink-on-dark-80);
+}
+
+.p-summary-line span:last-child,
+.p-summary-line strong {
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-align: right;
 }
 
 .p-summary-line--discount strong {
@@ -259,10 +269,16 @@
 .p-compare-list li {
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
   gap: 12px;
   font-size: 16px;
   line-height: 1.45;
   color: var(--ink-secondary);
+}
+
+.p-compare-list li span:last-child {
+  text-align: right;
+  max-width: 58%;
 }
 
 .p-compare-list li.p-compare-total {
