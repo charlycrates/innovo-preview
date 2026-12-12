@@ -1,0 +1,539 @@
+/* ==========================================================================
+   INNOVO HOGAR - ESTILOS DE PROPUESTA COMERCIAL
+   Extiende css/editorial-tokens.css y css/cuestionario.css
+   ========================================================================== */
+
+.p-meta-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 24px;
+  padding: 18px 20px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--line);
+}
+
+.p-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.p-meta-label {
+  font-family: var(--font-micro);
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--ink-label);
+}
+
+.p-meta-val {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--ink-primary);
+  line-height: 1.3;
+}
+
+.p-value-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.p-value-card {
+  background-color: var(--bg-input);
+  border: 1px solid var(--line-light);
+  padding: 20px;
+}
+
+.p-value-num {
+  display: block;
+  font-family: var(--font-micro);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  margin-bottom: 6px;
+}
+
+.p-value-card h3 {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink-primary);
+  margin-bottom: 8px;
+}
+
+.p-value-card p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* Desglose de partidas */
+.p-breakdown-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line);
+}
+
+.p-breakdown-row {
+  display: grid;
+  grid-template-columns: 36px 1fr auto;
+  gap: 16px;
+  align-items: start;
+  padding: 18px 4px;
+  border-bottom: 1px solid var(--line-light);
+}
+
+.p-item-idx {
+  font-family: var(--font-micro);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: var(--accent-brass);
+  padding-top: 4px;
+}
+
+.p-item-title {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--ink-primary);
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.p-item-desc {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.p-item-price {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: var(--ink-primary);
+  white-space: nowrap;
+  padding-top: 4px;
+}
+
+.p-breakdown-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 18px 4px 0;
+  border-top: 1px solid var(--line);
+}
+
+.p-breakdown-total-label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--ink-label);
+}
+
+.p-breakdown-total-val {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+/* Tarjeta oscura de resumen e inversion */
+.p-summary-card {
+  background-color: var(--bg-espresso);
+  color: var(--ink-on-dark);
+  padding: 36px;
+  margin-bottom: 36px;
+  border: 1px solid rgba(212, 180, 131, 0.3);
+}
+
+.p-summary-kicker {
+  display: block;
+  font-family: var(--font-micro);
+  font-size: 10px;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: var(--accent-champagne);
+  margin-bottom: 16px;
+}
+
+.p-summary-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(246, 241, 233, 0.16);
+}
+
+.p-summary-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  font-size: 17px;
+  color: var(--ink-on-dark-80);
+}
+
+.p-summary-line--discount strong {
+  color: var(--accent-champagne);
+  font-weight: 500;
+}
+
+.p-summary-final {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 22px;
+}
+
+.p-summary-final-label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--ink-on-dark);
+}
+
+.p-summary-final-amount {
+  font-family: var(--font-serif);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--accent-champagne);
+}
+
+.p-roi-note {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(246, 241, 233, 0.12);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-on-dark-80);
+}
+
+/* Comparativa a 24 meses */
+.p-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.p-compare-col {
+  background-color: var(--bg-input);
+  border: 1px solid var(--line-light);
+  padding: 24px;
+}
+
+.p-compare-col--highlight {
+  background-color: var(--bg-paper);
+  border-color: var(--accent-brass);
+}
+
+.p-compare-col h3 {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 500;
+  color: var(--ink-primary);
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line-light);
+}
+
+.p-compare-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.p-compare-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
+.p-compare-list li.p-compare-total {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+/* Alcance e ideas futuras */
+.p-scope-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.p-scope-box {
+  background-color: var(--bg-input);
+  border: 1px solid var(--line-light);
+  padding: 24px;
+}
+
+.p-scope-box--included {
+  border-top: 3px solid var(--accent-brass);
+}
+
+.p-scope-box--future {
+  border-top: 3px solid var(--bg-espresso);
+}
+
+.p-scope-box h3 {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 500;
+  color: var(--ink-primary);
+  margin-bottom: 12px;
+}
+
+.p-scope-list {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.p-scope-list li {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+.p-closing-note {
+  margin-top: 20px;
+  padding: 16px 20px;
+  background-color: var(--bg-paper);
+  border-left: 2px solid var(--accent-brass);
+  font-size: 16px;
+  color: var(--ink-primary);
+}
+
+/* Opciones de pago clicables + aprobacion */
+.p-payment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.p-pay-option {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  background-color: var(--bg-input);
+  border: 1px solid var(--line);
+  cursor: pointer;
+  transition: border-color var(--ease-editorial), background-color var(--ease-editorial), box-shadow var(--ease-editorial);
+}
+
+.p-pay-option:hover {
+  border-color: var(--bg-espresso);
+}
+
+.p-pay-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.p-pay-option.is-selected {
+  background-color: #FFFFFF;
+  border-color: var(--bg-espresso);
+  box-shadow: inset 0 0 0 1px var(--bg-espresso);
+}
+
+.p-pay-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.p-pay-tag {
+  font-family: var(--font-micro);
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+}
+
+.p-pay-check {
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  color: transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.p-pay-option.is-selected .p-pay-check {
+  background-color: var(--bg-espresso);
+  border-color: var(--bg-espresso);
+  color: var(--accent-champagne);
+}
+
+.p-pay-option h3 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--ink-primary);
+  line-height: 1.25;
+}
+
+.p-pay-detail {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+.p-pay-option:focus-within {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 2px;
+}
+
+.p-approve-box {
+  background-color: var(--bg-espresso);
+  color: var(--ink-on-dark);
+  padding: 36px 32px;
+  text-align: center;
+}
+
+.p-approve-selected {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent-champagne);
+  margin-bottom: 18px;
+}
+
+.p-approve-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.p-btn-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.p-doubt-wrap {
+  margin-top: 20px;
+}
+
+.p-doubt-link {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--ink-on-dark-80);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.p-doubt-link:hover {
+  color: var(--accent-champagne);
+}
+
+.p-approve-feedback {
+  display: none;
+  margin-top: 22px;
+  padding: 16px 20px;
+  border: 1px solid var(--accent-champagne);
+  background-color: rgba(212, 180, 131, 0.12);
+  color: var(--ink-on-dark);
+  font-size: 16px;
+}
+
+.p-approve-feedback.is-visible {
+  display: block;
+}
+
+.p-approve-feedback a {
+  color: var(--accent-champagne);
+  font-weight: 500;
+}
+
+@media (max-width: 767px) {
+  .p-meta-strip {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 16px;
+  }
+
+  .p-value-grid,
+  .p-compare-grid,
+  .p-scope-split,
+  .p-payment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .p-breakdown-row {
+    grid-template-columns: 28px 1fr;
+    gap: 8px 12px;
+  }
+
+  .p-item-price {
+    grid-column: 2;
+    padding-top: 0;
+  }
+
+  .p-summary-card,
+  .p-approve-box {
+    padding: 28px 20px;
+  }
+
+  .p-summary-final-amount {
+    font-size: 32px;
+  }
+
+  .p-btn-link,
+  .p-approve-actions button {
+    width: 100%;
+  }
+}
+
+@media print {
+  .q-back-link,
+  .p-approve-actions,
+  .p-doubt-wrap,
+  .p-approve-feedback {
+    display: none !important;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    font-size: 14px;
+  }
+
+  .q-block,
+  .p-summary-card,
+  .p-approve-box {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
